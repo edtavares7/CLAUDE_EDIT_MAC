@@ -1,0 +1,3142 @@
+{
+  "version": "2026-12-02",
+  "nota": "Fuente de verdad del catálogo de efectos. Cada componente de Remotion del arsenal, sus variantes, qué se ve, qué motion usa, para qué sirve y qué necesita. Lo lee herramientas/catalogo_arsenal.py para generar CATALOGO.md y validar que no falte nada. Al crear un efecto nuevo: agrégalo aquí.",
+  "componentes": [
+    {
+      "id": "TextoDetras",
+      "arsenal": "persona",
+      "archivo": "persona.tsx",
+      "grupo": "Profundidad con la persona",
+      "que_es": "Un titular gigante que queda DETRÁS de tu cabeza: tú tapas parte de las letras, como portada de revista.",
+      "motion": [
+        "oclusion",
+        "revelar",
+        "pop",
+        "flotar"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "texto, sub, variante, desde, tema",
+      "duracion": "2–4 s",
+      "momento": [
+        "gancho",
+        "titulo_de_seccion",
+        "remate"
+      ],
+      "emocion": [
+        "autoridad",
+        "impacto",
+        "premium"
+      ],
+      "usos": [
+        "Gancho de los primeros 2 s con la idea central en 1–2 palabras",
+        "Título de capítulo en un video largo",
+        "Palabra clave cuando la dices (\"IA\", \"VENDE\")"
+      ],
+      "usos_ampliados": [
+        "Portada del reel (miniatura) con el mismo encuadre",
+        "Nombre del invitado en entrevistas",
+        "Cifra grande detrás (\"$897\", \"24/7\")",
+        "Serie: misma plantilla, otra palabra cada episodio"
+      ],
+      "evitar": "Frases largas (más de 2 palabras pierde fuerza); fondos muy movidos detrás.",
+      "sonido": "whoosh_corto al entrar + golpe_suave/golpe_seco al asentarse",
+      "variantes": [
+        {
+          "v": "bloque",
+          "demo": "Texto detrás · bloque",
+          "escena": "Una palabra enorme en bloque sólido de color de acento detrás de la cabeza.",
+          "mejor_para": "palabra única de alto impacto"
+        },
+        {
+          "v": "revista",
+          "demo": "Texto detrás · portada de revista",
+          "escena": "Titular serif elegante tipo portada de revista con subtítulo, tú encima.",
+          "mejor_para": "tono editorial, autoridad, historias"
+        },
+        {
+          "v": "contorno",
+          "demo": "Texto detrás · contorno que se llena",
+          "escena": "Letras solo de contorno que se van rellenando de color.",
+          "mejor_para": "construir expectativa, revelar la palabra"
+        },
+        {
+          "v": "apilado",
+          "demo": "Texto detrás · palabras apiladas",
+          "escena": "Varias palabras apiladas una sobre otra que entran por turnos.",
+          "mejor_para": "frases de 2–3 palabras, listas cortas"
+        }
+      ]
+    },
+    {
+      "id": "RompeMarco",
+      "arsenal": "persona",
+      "archivo": "persona.tsx",
+      "grupo": "Profundidad con la persona",
+      "que_es": "Tu video vive dentro de un marco (tarjeta, teléfono, polaroid) pero tu cabeza se sale por arriba del marco.",
+      "motion": [
+        "oclusion",
+        "rompe_marco",
+        "pop",
+        "flotar"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "variante, etiqueta, desde",
+      "duracion": "2–5 s",
+      "momento": [
+        "gancho",
+        "presentacion",
+        "transicion"
+      ],
+      "emocion": [
+        "sorpresa",
+        "cercania",
+        "dinamismo"
+      ],
+      "usos": [
+        "Presentarte al inicio (\"soy [tu nombre] y…\")",
+        "Momento de energía alta en medio del video"
+      ],
+      "usos_ampliados": [
+        "Simular que sales de una publicación de redes",
+        "Polaroid para contar una anécdota o recuerdo",
+        "Etiqueta \"EN VIVO\" para anunciar una sesión",
+        "Teléfono para hablar de redes sociales o WhatsApp"
+      ],
+      "evitar": "Si mueves mucho la cabeza fuera del área, el efecto se rompe; elegir tramos con cabeza estable.",
+      "sonido": "pop_ui o swipe al aparecer el marco",
+      "variantes": [
+        {
+          "v": "tarjeta",
+          "demo": "Rompe el marco · tarjeta",
+          "escena": "Tarjeta redondeada con etiqueta (● EN VIVO), la cabeza sobresale.",
+          "mejor_para": "presentación, anuncio"
+        },
+        {
+          "v": "telefono",
+          "demo": "Rompe el marco · teléfono",
+          "escena": "Marco de celular, sales de la pantalla del teléfono.",
+          "mejor_para": "temas de redes, chat, apps"
+        },
+        {
+          "v": "polaroid",
+          "demo": "Rompe el marco · polaroid",
+          "escena": "Foto instantánea con texto escrito a mano abajo.",
+          "mejor_para": "historias personales, recuerdos, \"primer cliente\""
+        }
+      ]
+    },
+    {
+      "id": "Orbita",
+      "arsenal": "persona",
+      "archivo": "persona.tsx",
+      "grupo": "Profundidad con la persona",
+      "que_es": "Objetos que giran alrededor de tu cabeza, pasando por delante y por detrás de ti (3D real con oclusión).",
+      "motion": [
+        "orbita_3d",
+        "oclusion",
+        "loop",
+        "brillo"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "items (textos/emojis), variante, cx, cy, desde",
+      "duracion": "3–6 s",
+      "momento": [
+        "enumerar",
+        "explicar_concepto",
+        "gancho"
+      ],
+      "emocion": [
+        "tecnologia",
+        "abundancia",
+        "magia"
+      ],
+      "usos": [
+        "Enumerar beneficios o herramientas mientras hablas",
+        "Mostrar que algo trae muchas cosas (leads, ventas, tiempo)"
+      ],
+      "usos_ampliados": [
+        "Logos de herramientas que conectas (con permiso)",
+        "Ideas que te dan vueltas (\"tengo 100 pendientes\")",
+        "Anillo de luz como firma visual de la marca",
+        "Intro de serie con tu cara y el tema orbitando"
+      ],
+      "evitar": "Más de 6 elementos se vuelve ruido; textos largos no se leen girando.",
+      "sonido": "aire en loop suave + pop_ui cuando aparece cada elemento",
+      "variantes": [
+        {
+          "v": "fichas",
+          "demo": "Órbita · fichas",
+          "escena": "Fichas/tarjetitas con íconos girando alrededor.",
+          "mejor_para": "herramientas, servicios"
+        },
+        {
+          "v": "anillo",
+          "demo": "Órbita · anillo de luz",
+          "escena": "Anillo luminoso con símbolos (✓ IA $ ⚡) girando.",
+          "mejor_para": "look tech, firma visual"
+        },
+        {
+          "v": "palabras",
+          "demo": "Órbita · palabras",
+          "escena": "Palabras en mayúsculas girando (LEADS, VENTAS…).",
+          "mejor_para": "conceptos, beneficios"
+        }
+      ]
+    },
+    {
+      "id": "MuroDetras",
+      "arsenal": "persona",
+      "archivo": "persona.tsx",
+      "grupo": "Profundidad con la persona",
+      "que_es": "Detrás de ti aparece un muro de muchos videos/clips en mosaico.",
+      "motion": [
+        "oclusion",
+        "stagger",
+        "scroll_infinito",
+        "parallax"
+      ],
+      "necesita": [
+        "persona_webm",
+        "clips"
+      ],
+      "props": "variante, desde, m.clips",
+      "duracion": "3–6 s",
+      "momento": [
+        "gancho",
+        "prueba_social",
+        "portafolio"
+      ],
+      "emocion": [
+        "abundancia",
+        "credibilidad",
+        "energia"
+      ],
+      "usos": [
+        "\"He hecho 200 videos\" con el muro de tus videos detrás",
+        "Hook de autoridad: volumen de trabajo"
+      ],
+      "usos_ampliados": [
+        "Muro de testimonios en video de clientes",
+        "Muro de resultados (capturas)",
+        "Muro de \"contenido que no funciona\" (con filtro gris) vs. el tuyo",
+        "Muro de alumnos de la cohorte"
+      ],
+      "evitar": "Clips con mucho texto propio compiten con el tuyo; usar clips de terceros sin permiso.",
+      "sonido": "whoosh_largo + aire",
+      "variantes": [
+        {
+          "v": "oleada",
+          "demo": "Muro de videos · oleada",
+          "escena": "Los videos aparecen en ola desde el centro.",
+          "mejor_para": "revelación de volumen"
+        },
+        {
+          "v": "filas",
+          "demo": "Muro de videos · filas que corren",
+          "escena": "Filas que se desplazan en direcciones opuestas sin fin.",
+          "mejor_para": "fondo continuo mientras hablas"
+        },
+        {
+          "v": "inclinado",
+          "demo": "Muro de videos · inclinado",
+          "escena": "Muro en perspectiva inclinada, look editorial.",
+          "mejor_para": "estética premium"
+        }
+      ]
+    },
+    {
+      "id": "TarjetasDetras",
+      "arsenal": "persona",
+      "archivo": "persona.tsx",
+      "grupo": "Profundidad con la persona",
+      "que_es": "Tarjetas 3D de interfaz (avisos, datos) flotando detrás de ti.",
+      "motion": [
+        "oclusion",
+        "flotar",
+        "stagger",
+        "parallax"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "variante, desde",
+      "duracion": "3–5 s",
+      "momento": [
+        "explicar",
+        "beneficios",
+        "contexto"
+      ],
+      "emocion": [
+        "orden",
+        "tecnologia",
+        "claridad"
+      ],
+      "usos": [
+        "Mostrar los elementos de un sistema mientras lo explicas",
+        "Contexto visual sin cortar tu toma"
+      ],
+      "usos_ampliados": [
+        "Tarjetas con preguntas frecuentes detrás",
+        "Tarjetas de pasos de un proceso",
+        "Notificaciones reales (anonimizadas) de clientes"
+      ],
+      "evitar": "Tarjetas con texto pequeño: deben leerse en el celular.",
+      "sonido": "pop_ui escalonado",
+      "variantes": [
+        {
+          "v": "flotando",
+          "demo": "Tarjetas flotantes detrás",
+          "escena": "Tarjetas sueltas flotando a distintas profundidades.",
+          "mejor_para": "ambiente tech"
+        },
+        {
+          "v": "abanico",
+          "demo": "Tarjetas · abanico",
+          "escena": "Tarjetas abiertas en abanico como cartas.",
+          "mejor_para": "opciones, planes, paquetes"
+        },
+        {
+          "v": "cascada",
+          "demo": "Tarjetas · cascada",
+          "escena": "Tarjetas cayendo en cascada escalonada.",
+          "mejor_para": "muchas cosas que llegan"
+        }
+      ]
+    },
+    {
+      "id": "FondoNuevo",
+      "arsenal": "persona",
+      "archivo": "persona.tsx",
+      "grupo": "Profundidad con la persona",
+      "que_es": "Pantalla verde sin pantalla verde: cambia el fondo de tu toma por otro.",
+      "motion": [
+        "sustitucion_fondo",
+        "parallax",
+        "loop"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "variante (estudio, retrato, cuadricula, degradado, video), desde",
+      "duracion": "toda la toma o tramos",
+      "momento": [
+        "todo_el_video",
+        "cambio_de_tema"
+      ],
+      "emocion": [
+        "profesional",
+        "limpio",
+        "premium"
+      ],
+      "usos": [
+        "Ocultar un fondo desordenado (oficina, cuarto)",
+        "Dar look de estudio a una grabación casera"
+      ],
+      "usos_ampliados": [
+        "Cambiar de fondo en cada sección del video (marca el capítulo)",
+        "Fondo con tu producto o fábrica de video",
+        "Fondo de cuadrícula clara estilo Apple para tutoriales",
+        "Fondo de video (b-roll) detrás para contexto"
+      ],
+      "evitar": "Cabello muy fino o movimientos rápidos de manos pueden dejar halos; revisar fotogramas.",
+      "sonido": "ninguno (o whoosh en el cambio)",
+      "variantes": [
+        {
+          "v": "estudio",
+          "demo": "Fondo nuevo · estudio",
+          "escena": "Fondo oscuro de estudio con luz de acento.",
+          "mejor_para": "look premium general"
+        },
+        {
+          "v": "retrato",
+          "demo": "Fondo nuevo · modo retrato",
+          "escena": "Tu propio fondo pero desenfocado como cámara cara.",
+          "mejor_para": "mantener el lugar real, verse profesional"
+        },
+        {
+          "v": "cuadricula",
+          "demo": "Fondo nuevo · cuadrícula clara",
+          "escena": "Fondo claro con cuadrícula suave.",
+          "mejor_para": "tutoriales, estilo Apple"
+        },
+        {
+          "v": "degradado",
+          "demo": "Fondo nuevo · degradado vivo",
+          "escena": "Degradado de colores que se mueve lento.",
+          "mejor_para": "reels inspiracionales"
+        }
+      ]
+    },
+    {
+      "id": "RecortePapel",
+      "arsenal": "persona",
+      "archivo": "persona.tsx",
+      "grupo": "Profundidad con la persona",
+      "que_es": "Tú recortado como sticker de papel con borde blanco, sobre fondo de papel.",
+      "motion": [
+        "textura_papel",
+        "stop_motion",
+        "pop"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "variante, titulo, desde",
+      "duracion": "2–4 s",
+      "momento": [
+        "historia",
+        "lista",
+        "transicion"
+      ],
+      "emocion": [
+        "artesanal",
+        "humano",
+        "divertido"
+      ],
+      "usos": [
+        "Contar una historia con tono cercano",
+        "Intro de un formato \"paso a paso\""
+      ],
+      "usos_ampliados": [
+        "Diario de la semana (collage)",
+        "Antes/después de tu vida o negocio en recortes",
+        "Explicar con look de cuaderno para un público no técnico"
+      ],
+      "evitar": "Usarlo en anuncios serios de precio alto (se ve casual).",
+      "sonido": "papel + clack",
+      "variantes": [
+        {
+          "v": "sticker",
+          "demo": "Recorte de papel · sticker",
+          "escena": "Sticker con borde blanco y sombra.",
+          "mejor_para": "acento divertido"
+        },
+        {
+          "v": "stopmotion",
+          "demo": "Recorte de papel · stop-motion",
+          "escena": "Movimiento a saltos tipo animación cuadro a cuadro.",
+          "mejor_para": "tutorial manual, paso a paso"
+        },
+        {
+          "v": "collage",
+          "demo": "Recorte de papel · collage",
+          "escena": "Varios recortes y título tipo collage.",
+          "mejor_para": "resumen de semana, historias"
+        }
+      ]
+    },
+    {
+      "id": "Holograma",
+      "arsenal": "persona",
+      "archivo": "persona.tsx",
+      "grupo": "Profundidad con la persona",
+      "que_es": "Tú como holograma azulado proyectado, con líneas de escaneo.",
+      "motion": [
+        "textura_holograma",
+        "glitch",
+        "loop"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "variante, desde",
+      "duracion": "2–4 s",
+      "momento": [
+        "futuro",
+        "ia",
+        "transicion"
+      ],
+      "emocion": [
+        "futurista",
+        "tecnologia",
+        "misterio"
+      ],
+      "usos": [
+        "Hablar del futuro o de la IA",
+        "\"Tu asistente que trabaja 24/7\""
+      ],
+      "usos_ampliados": [
+        "Representar a tu clon de IA o agente",
+        "Mensaje desde el futuro (\"en 2027…\")",
+        "Llamada/reunión simulada"
+      ],
+      "evitar": "Tramos largos: cansa la vista.",
+      "sonido": "estatica + glitch_corto",
+      "variantes": [
+        {
+          "v": "proyector",
+          "demo": "Holograma · proyector",
+          "escena": "Proyección desde abajo con haz de luz.",
+          "mejor_para": "futuro, IA"
+        },
+        {
+          "v": "glitch",
+          "demo": "Holograma · con glitch",
+          "escena": "Holograma con fallas digitales.",
+          "mejor_para": "error, IA que falla, tensión"
+        }
+      ]
+    },
+    {
+      "id": "ContornoNeon",
+      "arsenal": "persona",
+      "archivo": "persona.tsx",
+      "grupo": "Profundidad con la persona",
+      "que_es": "Efectos sobre tu silueta: contorno de neón, estela de copias o clones.",
+      "motion": [
+        "brillo",
+        "eco",
+        "clones"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "variante, desde",
+      "duracion": "1–3 s",
+      "momento": [
+        "remate",
+        "transicion",
+        "energia"
+      ],
+      "emocion": [
+        "energia",
+        "estilo",
+        "diversion"
+      ],
+      "usos": [
+        "Remarcar un momento fuerte (golpe de energía)",
+        "Transición entre secciones"
+      ],
+      "usos_ampliados": [
+        "Clones para \"yo hago 3 trabajos a la vez\"",
+        "Eco para mostrar velocidad (\"en 5 minutos\")",
+        "Neón como firma de fin de video"
+      ],
+      "evitar": "Usarlo seguido: pierde impacto.",
+      "sonido": "whoosh_doble (eco) · brillo (neón)",
+      "variantes": [
+        {
+          "v": "neon",
+          "demo": "Contorno neón",
+          "escena": "Borde luminoso de color alrededor de ti.",
+          "mejor_para": "remate, cierre"
+        },
+        {
+          "v": "eco",
+          "demo": "Eco (estela de copias)",
+          "escena": "Copias con retraso que dejan estela.",
+          "mejor_para": "velocidad, movimiento"
+        },
+        {
+          "v": "doble",
+          "demo": "Clones",
+          "escena": "Dos o más copias de ti a los lados.",
+          "mejor_para": "\"hago todo yo\", multitarea"
+        }
+      ]
+    },
+    {
+      "id": "LluviaDetras",
+      "arsenal": "persona",
+      "archivo": "persona.tsx",
+      "grupo": "Profundidad con la persona",
+      "que_es": "Íconos que caen detrás de ti (dinero, mensajes, notificaciones).",
+      "motion": [
+        "caer",
+        "oclusion",
+        "loop"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "items, desde",
+      "duracion": "2–4 s",
+      "momento": [
+        "resultado",
+        "abundancia"
+      ],
+      "emocion": [
+        "exito",
+        "abundancia"
+      ],
+      "usos": [
+        "\"Y empezaron a llegar mensajes\"",
+        "Resultado de una campaña"
+      ],
+      "usos_ampliados": [
+        "Lluvia de leads, pedidos o reseñas",
+        "Lluvia de problemas (❌) para el dolor"
+      ],
+      "evitar": "Promesas de dinero fácil (cuidado con políticas de anuncios).",
+      "sonido": "monedas / notificacion",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Lluvia detrás",
+          "escena": "Íconos cayendo detrás de la persona.",
+          "mejor_para": "resultados"
+        }
+      ]
+    },
+    {
+      "id": "TelefonoFlotante",
+      "arsenal": "persona",
+      "archivo": "interfaz.tsx",
+      "grupo": "Interfaz",
+      "que_es": "Uno o varios teléfonos 3D flotando con contenido o con tu propio video adentro.",
+      "motion": [
+        "flotar",
+        "parallax",
+        "3d_tilt"
+      ],
+      "necesita": [],
+      "props": "variante (solo, mano, trio), desde",
+      "duracion": "2–5 s",
+      "momento": [
+        "producto",
+        "demo",
+        "redes"
+      ],
+      "emocion": [
+        "moderno",
+        "producto"
+      ],
+      "usos": [
+        "Mostrar un reel, app o chat como producto",
+        "Hablar de redes sociales"
+      ],
+      "usos_ampliados": [
+        "Mostrar el resultado final (\"así queda tu anuncio\")",
+        "Comparar 3 versiones de un anuncio (trío)",
+        "Mockup de landing en celular"
+      ],
+      "evitar": "Contenido diminuto dentro del teléfono.",
+      "sonido": "aire + swipe",
+      "variantes": [
+        {
+          "v": "solo",
+          "demo": "Teléfono flotante",
+          "escena": "Un teléfono flotando con interfaz.",
+          "mejor_para": "producto"
+        },
+        {
+          "v": "mano",
+          "demo": "Teléfono flotante · tu video adentro",
+          "escena": "Teléfono con tu video reproduciéndose dentro.",
+          "mejor_para": "\"así se ve en redes\""
+        },
+        {
+          "v": "trio",
+          "demo": "Teléfonos · trío",
+          "escena": "Tres teléfonos en abanico.",
+          "mejor_para": "variantes, portafolio"
+        }
+      ]
+    },
+    {
+      "id": "MundoInterfaz",
+      "arsenal": "persona",
+      "archivo": "interfaz.tsx",
+      "grupo": "Interfaz",
+      "que_es": "Tarjetas de app (aviso, chat, gráfica, dato, botón, interruptor) flotando en el espacio.",
+      "motion": [
+        "flotar",
+        "stagger",
+        "pop"
+      ],
+      "necesita": [],
+      "props": "tarjetas, variante, desde",
+      "duracion": "2–4 s",
+      "momento": [
+        "explicar_sistema",
+        "beneficios"
+      ],
+      "emocion": [
+        "tecnologia",
+        "orden"
+      ],
+      "usos": [
+        "Explicar las piezas de un sistema automático",
+        "Ambiente tech sin mostrar una app real"
+      ],
+      "usos_ampliados": [
+        "Dashboard ficticio del alumno al terminar la cohorte",
+        "Lista de funciones de un producto"
+      ],
+      "evitar": "Saturar con muchas tarjetas.",
+      "sonido": "swipe + pops",
+      "variantes": [
+        {
+          "v": "flotando",
+          "demo": "Mundo interfaz · flotando",
+          "escena": "Tarjetas flotando libres.",
+          "mejor_para": "ambiente"
+        },
+        {
+          "v": "alrededor",
+          "demo": "Mundo interfaz · alrededor",
+          "escena": "Tarjetas alrededor de la persona.",
+          "mejor_para": "tú como centro del sistema"
+        },
+        {
+          "v": "pila",
+          "demo": "Mundo interfaz · pila",
+          "escena": "Tarjetas apiladas ordenadas.",
+          "mejor_para": "orden, lista"
+        }
+      ]
+    },
+    {
+      "id": "MuroTitulares",
+      "arsenal": "persona",
+      "archivo": "interfaz.tsx",
+      "grupo": "Texto",
+      "que_es": "Muro de titulares de noticias, notas o comentarios que llenan la pantalla.",
+      "motion": [
+        "stagger",
+        "scroll_infinito",
+        "parallax"
+      ],
+      "necesita": [],
+      "props": "titulares, variante, desde",
+      "duracion": "2–4 s",
+      "momento": [
+        "contexto",
+        "dolor",
+        "prueba_social"
+      ],
+      "emocion": [
+        "urgencia",
+        "relevancia"
+      ],
+      "usos": [
+        "\"Todo el mundo habla de IA\" (contexto)",
+        "Comentarios de gente con el mismo problema"
+      ],
+      "usos_ampliados": [
+        "Objeciones típicas en forma de comentarios",
+        "Preguntas reales de alumnos",
+        "Notas de prensa sobre tu industria (citar fuente)"
+      ],
+      "evitar": "Inventar titulares de medios reales con su marca (no imitar medios).",
+      "sonido": "pops escalonados / maquina_escribir",
+      "variantes": [
+        {
+          "v": "noticias",
+          "demo": "Muro de titulares · noticias",
+          "escena": "Recortes de titulares tipo periódico genérico.",
+          "mejor_para": "contexto, tendencia"
+        },
+        {
+          "v": "notas",
+          "demo": "Muro de titulares · notas",
+          "escena": "Notas adhesivas con frases.",
+          "mejor_para": "ideas, pendientes, dolor"
+        },
+        {
+          "v": "comentarios",
+          "demo": "Muro de titulares · comentarios",
+          "escena": "Comentarios de redes genéricos.",
+          "mejor_para": "objeciones, prueba social"
+        }
+      ]
+    },
+    {
+      "id": "Garabato",
+      "arsenal": "persona",
+      "archivo": "interfaz.tsx",
+      "grupo": "Texto",
+      "que_es": "Trazos a mano que se dibujan y 'tiemblan' vivos: círculo, subrayado, flecha, tache, check, estrellas, corchete, resaltador.",
+      "motion": [
+        "dibujar",
+        "boiling"
+      ],
+      "necesita": [],
+      "props": "tipo, x, y, w, h, color, grosor (Garabato) · variante (DemoGarabatos)",
+      "duracion": "0.5–2 s",
+      "momento": [
+        "enfasis",
+        "explicar",
+        "dato"
+      ],
+      "emocion": [
+        "humano",
+        "claridad"
+      ],
+      "usos": [
+        "Circular un número o palabra importante",
+        "Tachar lo que no hay que hacer"
+      ],
+      "usos_ampliados": [
+        "Encima de una captura de pantalla real",
+        "Flecha hacia el botón del CTA",
+        "Corregir un error en pantalla (\"no así → así\")"
+      ],
+      "evitar": "Más de 2 garabatos simultáneos.",
+      "sonido": "marcador · lapiz",
+      "variantes": [
+        {
+          "v": "marcador",
+          "demo": "Garabato vivo · marcador",
+          "escena": "Trazos de marcador de color.",
+          "mejor_para": "énfasis general"
+        },
+        {
+          "v": "tiza",
+          "demo": "Garabato vivo · tiza",
+          "escena": "Trazos con textura de gis.",
+          "mejor_para": "explicación tipo clase"
+        },
+        {
+          "v": "pizarra",
+          "demo": "Garabato vivo · pizarrón",
+          "escena": "Fondo de pizarrón con trazos.",
+          "mejor_para": "minilección"
+        }
+      ]
+    },
+    {
+      "id": "LetrasVidrio",
+      "arsenal": "persona",
+      "archivo": "interfaz.tsx",
+      "grupo": "Texto",
+      "que_es": "Texto con efecto de vidrio esmerilado (glassmorphism) sobre el video.",
+      "motion": [
+        "pop",
+        "brillo",
+        "presionar"
+      ],
+      "necesita": [],
+      "props": "texto, variante, desde",
+      "duracion": "1–3 s",
+      "momento": [
+        "palabra_clave",
+        "titulo"
+      ],
+      "emocion": [
+        "premium",
+        "moderno"
+      ],
+      "usos": [
+        "Palabra clave elegante sobre tu toma",
+        "Título de sección"
+      ],
+      "usos_ampliados": [
+        "Teclas para atajos o pasos (\"L-E-A-D-S\")",
+        "Pastilla como etiqueta de tema arriba del video"
+      ],
+      "evitar": "Fondos claros (pierde el efecto vidrio).",
+      "sonido": "pop_ui · tecla (teclas)",
+      "variantes": [
+        {
+          "v": "gigante",
+          "demo": "Letras de vidrio · gigante",
+          "escena": "Palabra enorme de vidrio.",
+          "mejor_para": "palabra clave"
+        },
+        {
+          "v": "pastilla",
+          "demo": "Letras de vidrio · pastilla",
+          "escena": "Pastilla de vidrio con texto corto.",
+          "mejor_para": "etiqueta, tema"
+        },
+        {
+          "v": "teclas",
+          "demo": "Letras de vidrio · teclas",
+          "escena": "Cada letra en una tecla de vidrio que se presiona.",
+          "mejor_para": "acrónimos, pasos"
+        }
+      ]
+    },
+    {
+      "id": "ZoomDigital",
+      "arsenal": "persona",
+      "archivo": "interfaz.tsx",
+      "grupo": "Cámara",
+      "que_es": "Acercamiento digital a una zona del video con recuadro o con lupa.",
+      "motion": [
+        "push_in",
+        "recuadro",
+        "lupa"
+      ],
+      "necesita": [],
+      "props": "x, y, w, h, etiqueta, variante, desde",
+      "duracion": "1–3 s",
+      "momento": [
+        "detalle",
+        "prueba",
+        "enfasis"
+      ],
+      "emocion": [
+        "revelacion",
+        "atencion"
+      ],
+      "usos": [
+        "Señalar un detalle (producto, pantalla, gesto)",
+        "\"Mira esto\""
+      ],
+      "usos_ampliados": [
+        "Lupa sobre letra pequeña de un contrato o factura",
+        "Zoom al número en una captura de resultados"
+      ],
+      "evitar": "Zoom a video de baja resolución (se pixelea).",
+      "sonido": "zoomin + obturador",
+      "variantes": [
+        {
+          "v": "mira",
+          "demo": "Zoom digital · mira",
+          "escena": "Recuadro tipo visor que se acerca.",
+          "mejor_para": "detalle técnico"
+        },
+        {
+          "v": "lupa",
+          "demo": "Zoom digital · lupa",
+          "escena": "Lupa circular que amplía una zona.",
+          "mejor_para": "letra pequeña, detalle"
+        }
+      ]
+    },
+    {
+      "id": "CambioEscena",
+      "arsenal": "persona",
+      "archivo": "interfaz.tsx",
+      "grupo": "Cámara",
+      "que_es": "Cambio de escena con destello blanco y etiqueta \"SIMULACIÓN CON IA\" (para escenas generadas con IA).",
+      "motion": [
+        "destello",
+        "corte"
+      ],
+      "necesita": [],
+      "props": "texto, desde · piezas sueltas: Destello, EtiquetaIA",
+      "duracion": "0.5–1 s",
+      "momento": [
+        "transicion",
+        "escena_ia"
+      ],
+      "emocion": [
+        "sorpresa",
+        "transparencia"
+      ],
+      "usos": [
+        "Entrar a una escena simulada con IA (avisando que es simulación)"
+      ],
+      "usos_ampliados": [
+        "Antes/después mágico",
+        "Cambio a otro nicho (\"si fueras abogado…\")"
+      ],
+      "evitar": "Presentar escenas de IA como reales: siempre etiqueta.",
+      "sonido": "destello",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Cambio con destello + etiqueta IA",
+          "escena": "Flash blanco y etiqueta de simulación.",
+          "mejor_para": "escenas IA"
+        }
+      ]
+    },
+    {
+      "id": "Checklist",
+      "arsenal": "persona",
+      "archivo": "interfaz.tsx",
+      "grupo": "Datos",
+      "que_es": "Lista que se va palomeando ✓ elemento por elemento.",
+      "motion": [
+        "stagger",
+        "dibujar",
+        "pop"
+      ],
+      "necesita": [],
+      "props": "items, titulo",
+      "duracion": "2–4 s",
+      "momento": [
+        "resumen",
+        "oferta",
+        "requisitos"
+      ],
+      "emocion": [
+        "orden",
+        "confianza"
+      ],
+      "usos": [
+        "Lo que incluye la oferta",
+        "Resumen final del video"
+      ],
+      "usos_ampliados": [
+        "Requisitos para entrar a la cohorte",
+        "Checklist descargable (lead magnet) mostrado en video"
+      ],
+      "evitar": "Más de 5 elementos en un solo cuadro.",
+      "sonido": "pops con subida_ui + exito",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Checklist",
+          "escena": "Lista con palomitas que aparecen.",
+          "mejor_para": "oferta, resumen"
+        }
+      ]
+    },
+    {
+      "id": "GraficaCrece",
+      "arsenal": "persona",
+      "archivo": "interfaz.tsx",
+      "grupo": "Datos",
+      "que_es": "Gráfica de barras o línea que crece.",
+      "motion": [
+        "crecer",
+        "dibujar"
+      ],
+      "necesita": [
+        "datos_reales"
+      ],
+      "props": "datos, etiqueta, variante",
+      "duracion": "2–3 s",
+      "momento": [
+        "resultado",
+        "prueba"
+      ],
+      "emocion": [
+        "exito",
+        "progreso"
+      ],
+      "usos": [
+        "Resultado de un cliente",
+        "Tendencia del mercado"
+      ],
+      "usos_ampliados": [
+        "Progreso del alumno semana a semana",
+        "Comparar con/sin sistema"
+      ],
+      "evitar": "Datos inventados en videos publicados.",
+      "sonido": "subida_ui escalonada",
+      "variantes": [
+        {
+          "v": "barras",
+          "demo": "Gráfica que crece · barras",
+          "escena": "Barras que suben una a una.",
+          "mejor_para": "comparar periodos"
+        },
+        {
+          "v": "linea",
+          "demo": "Gráfica que crece · línea",
+          "escena": "Línea que se dibuja hacia arriba.",
+          "mejor_para": "tendencia"
+        }
+      ]
+    },
+    {
+      "id": "EscenaApple",
+      "arsenal": "persona",
+      "archivo": "layouts.tsx",
+      "grupo": "Layouts completos",
+      "que_es": "Escena tipo keynote de Apple: fondo limpio, pastilla de paso, título grande, apoyos mínimos.",
+      "motion": [
+        "pop",
+        "escribir",
+        "stagger",
+        "dibujar"
+      ],
+      "necesita": [],
+      "props": "variante (gancho, chat, archivo), titulo, resaltar · piezas: PastillaPaso, BarraChat, TarjetaArchivo, MuroIconos, PersonaTarjeta",
+      "duracion": "3–6 s por escena",
+      "momento": [
+        "tutorial",
+        "gancho",
+        "paso_a_paso"
+      ],
+      "emocion": [
+        "claridad",
+        "premium",
+        "confianza"
+      ],
+      "usos": [
+        "Tutorial paso a paso (Paso 1 de 3)",
+        "Gancho limpio con muro de íconos"
+      ],
+      "usos_ampliados": [
+        "Formato fijo de la cohorte (cada lección = misma estética)",
+        "Mostrar un prompt escribiéndose (chat)",
+        "Mostrar el 'archivo de estilo' o configuración"
+      ],
+      "evitar": "Meter demasiados elementos: el estilo vive del espacio vacío.",
+      "sonido": "whoosh_largo + golpe_suave + pops",
+      "variantes": [
+        {
+          "v": "gancho",
+          "demo": "Estilo Apple · gancho",
+          "escena": "Muro de íconos arriba, título grande con palabra circulada.",
+          "mejor_para": "primer segundo"
+        },
+        {
+          "v": "chat",
+          "demo": "Estilo Apple · chat que escribe",
+          "escena": "Barra de chat que escribe un prompt.",
+          "mejor_para": "mostrar cómo pedirle a la IA"
+        },
+        {
+          "v": "archivo",
+          "demo": "Estilo Apple · archivo de estilo",
+          "escena": "Tarjeta de archivo con filas de configuración.",
+          "mejor_para": "mostrar configuración/resultado"
+        },
+        {
+          "v": "gancho oscuro",
+          "demo": "Estilo Apple · versión oscura",
+          "escena": "Misma escena con tema oscuro (cian).",
+          "mejor_para": "marcas de tecnología (oscuro + cian)"
+        }
+      ]
+    },
+    {
+      "id": "Sandwich",
+      "arsenal": "persona",
+      "archivo": "layouts.tsx",
+      "grupo": "Layouts completos",
+      "que_es": "Tu video en una franja al centro con texto arriba y abajo (formato sándwich).",
+      "motion": [
+        "revelar",
+        "pop",
+        "contar"
+      ],
+      "necesita": [],
+      "props": "titulo, resaltar, numero, palabra, variante",
+      "duracion": "todo un reel o tramos",
+      "momento": [
+        "gancho",
+        "todo_el_video"
+      ],
+      "emocion": [
+        "claridad",
+        "retencion"
+      ],
+      "usos": [
+        "Reel con el gancho escrito siempre visible",
+        "Número gigante como promesa (\"3 errores\")"
+      ],
+      "usos_ampliados": [
+        "Clip de podcast/entrevista con título fijo",
+        "Mostrar el crudo vs editado (antes)"
+      ],
+      "evitar": "Franja de video muy delgada en tomas con mucho movimiento.",
+      "sonido": "golpe_seco al número",
+      "variantes": [
+        {
+          "v": "titulo",
+          "demo": "Sándwich · título",
+          "escena": "Título arriba, video al centro, remate abajo.",
+          "mejor_para": "reels educativos"
+        },
+        {
+          "v": "numero",
+          "demo": "Sándwich · número gigante",
+          "escena": "Número enorme junto a la franja.",
+          "mejor_para": "listas, promesas numéricas"
+        },
+        {
+          "v": "antes",
+          "demo": "Sándwich · crudo",
+          "escena": "La toma cruda sin editar como 'antes'.",
+          "mejor_para": "antes/después de edición"
+        }
+      ]
+    },
+    {
+      "id": "ListaContador",
+      "arsenal": "persona",
+      "archivo": "layouts.tsx",
+      "grupo": "Layouts completos",
+      "que_es": "Lista numerada que avanza mientras hablas (columnas o ruleta).",
+      "motion": [
+        "stagger",
+        "ruleta",
+        "contar"
+      ],
+      "necesita": [],
+      "props": "items, variante",
+      "duracion": "todo el tramo de la lista",
+      "momento": [
+        "lista",
+        "desarrollo"
+      ],
+      "emocion": [
+        "orden",
+        "progreso"
+      ],
+      "usos": [
+        "\"3 errores que…\" con el número actual resaltado",
+        "Top 5"
+      ],
+      "usos_ampliados": [
+        "Agenda de la cohorte por semanas",
+        "Ruleta para \"¿qué herramienta usar?\""
+      ],
+      "evitar": "Listas de más de 7.",
+      "sonido": "tic por elemento",
+      "variantes": [
+        {
+          "v": "columnas",
+          "demo": "Lista con contador",
+          "escena": "Lista con el elemento actual resaltado.",
+          "mejor_para": "tops, listas"
+        },
+        {
+          "v": "ruleta",
+          "demo": "Lista · ruleta",
+          "escena": "Lista que gira como ruleta vertical.",
+          "mejor_para": "sorpresa, selección"
+        }
+      ]
+    },
+    {
+      "id": "CarruselMuestras",
+      "arsenal": "persona",
+      "archivo": "layouts.tsx",
+      "grupo": "Layouts completos",
+      "que_es": "Showreel: muchas muestras en filas que corren o dentro de un teléfono.",
+      "motion": [
+        "scroll_infinito",
+        "parallax"
+      ],
+      "necesita": [
+        "clips"
+      ],
+      "props": "variante, m.clips",
+      "duracion": "2–4 s",
+      "momento": [
+        "portafolio",
+        "prueba"
+      ],
+      "emocion": [
+        "abundancia",
+        "credibilidad"
+      ],
+      "usos": [
+        "Mostrar ejemplos de lo que se puede crear",
+        "Portafolio"
+      ],
+      "usos_ampliados": [
+        "Resultados de alumnos",
+        "Plantillas incluidas en la oferta"
+      ],
+      "evitar": "Clips de terceros sin permiso.",
+      "sonido": "whoosh_largo",
+      "variantes": [
+        {
+          "v": "filas",
+          "demo": "Carrusel de muestras",
+          "escena": "Filas de muestras desplazándose.",
+          "mejor_para": "portafolio"
+        },
+        {
+          "v": "telefono",
+          "demo": "Carrusel en teléfono",
+          "escena": "Muestras pasando dentro de un teléfono.",
+          "mejor_para": "reels/redes"
+        }
+      ]
+    },
+    {
+      "id": "AlejarRevelar",
+      "arsenal": "persona",
+      "archivo": "layouts.tsx",
+      "grupo": "Layouts completos",
+      "que_es": "Empieza a pantalla completa y se aleja para revelar que tu video estaba dentro de una tarjeta o monitor.",
+      "motion": [
+        "pull_out",
+        "revelar",
+        "3d_tilt"
+      ],
+      "necesita": [],
+      "props": "variante, desde",
+      "duracion": "1.5–3 s",
+      "momento": [
+        "giro",
+        "revelacion",
+        "cierre"
+      ],
+      "emocion": [
+        "sorpresa",
+        "meta"
+      ],
+      "usos": [
+        "Giro: \"todo esto lo hizo la IA\"",
+        "Cerrar mostrando el producto"
+      ],
+      "usos_ampliados": [
+        "Revelar que estás en una sesión en vivo de la cohorte",
+        "Transición a la pantalla del curso"
+      ],
+      "evitar": "Usarlo al inicio (necesita contexto previo).",
+      "sonido": "zoomout + golpe_suave",
+      "variantes": [
+        {
+          "v": "tarjeta",
+          "demo": "Alejar y revelar · tarjeta",
+          "escena": "Se aleja hasta quedar en una tarjeta.",
+          "mejor_para": "giro"
+        },
+        {
+          "v": "monitor",
+          "demo": "Alejar y revelar · monitor",
+          "escena": "Se aleja hasta un monitor sobre escritorio.",
+          "mejor_para": "\"así se ve en la computadora\""
+        }
+      ]
+    },
+    {
+      "id": "AppTerminal",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Pantallas simuladas",
+      "que_es": "Terminal que se escribe sola: comando, 'pensando…', resultados con ✓.",
+      "motion": [
+        "escribir",
+        "stagger",
+        "spinner"
+      ],
+      "necesita": [],
+      "props": "lineas [{t, tipo: cmd|out|ok|spin|ia, txt}], tam, max",
+      "duracion": "3–6 s",
+      "momento": [
+        "demo",
+        "como_funciona"
+      ],
+      "emocion": [
+        "tecnico",
+        "magia",
+        "rapidez"
+      ],
+      "usos": [
+        "Mostrar a Claude Code o a un script haciendo una tarea",
+        "\"Con un comando…\""
+      ],
+      "usos_ampliados": [
+        "Simular el proceso real sin exponer datos de clientes",
+        "Bitácora de lo que hizo el agente en la noche"
+      ],
+      "evitar": "Comandos que no existen presentados como reales en un tutorial.",
+      "sonido": "teclado + tecla (Enter) + carga + subida_ui + exito",
+      "variantes": [
+        {
+          "v": "normal",
+          "demo": "Terminal que se escribe sola",
+          "escena": "Ventana de terminal oscura escribiendo y marcando ✓.",
+          "mejor_para": "demos técnicas"
+        },
+        {
+          "v": "con zoom",
+          "demo": "Terminal · zoom a lo importante",
+          "escena": "La cámara se acerca a las líneas de resultado.",
+          "mejor_para": "legibilidad en celular"
+        }
+      ]
+    },
+    {
+      "id": "AppChat",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Pantallas simuladas",
+      "que_es": "Chat con IA: se escribe la pregunta, se envía, 'pensando' y la respuesta llega palabra por palabra; puede terminar en una tarjeta (cotización).",
+      "motion": [
+        "escribir",
+        "streaming",
+        "pop"
+      ],
+      "necesita": [],
+      "props": "pregunta, respuesta, t0, extra (ReactNode), nombre · TarjetaCotizacion",
+      "duracion": "3–5 s",
+      "momento": [
+        "demo",
+        "prompt",
+        "resultado"
+      ],
+      "emocion": [
+        "facilidad",
+        "magia"
+      ],
+      "usos": [
+        "Mostrar el prompt exacto que enseñas",
+        "\"Le pido esto y me da esto\""
+      ],
+      "usos_ampliados": [
+        "Pregunta típica de un cliente y la respuesta del asistente",
+        "Biblioteca de prompts del curso, uno por reel"
+      ],
+      "evitar": "Respuestas largas (no se leen): máximo ~25 palabras.",
+      "sonido": "teclado + mensaje_enviado + mensaje_recibido",
+      "variantes": [
+        {
+          "v": "respuesta",
+          "demo": "Chat con IA · respuesta en vivo",
+          "escena": "Chat oscuro con respuesta que se escribe.",
+          "mejor_para": "prompts"
+        },
+        {
+          "v": "con tarjeta",
+          "demo": "Chat con IA · entrega una cotización",
+          "escena": "La IA responde con una tarjeta de cotización y botón.",
+          "mejor_para": "consulta → cotización"
+        }
+      ]
+    },
+    {
+      "id": "AppHoja",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Pantallas simuladas",
+      "que_es": "Hoja de cálculo que se llena sola con destello por fila, estado ✓ y total que sube.",
+      "motion": [
+        "stagger",
+        "contar",
+        "flash"
+      ],
+      "necesita": [],
+      "props": "filas [{c, p, m}], t0, paso, estado",
+      "duracion": "2.5–4 s",
+      "momento": [
+        "demo",
+        "resultado",
+        "orden"
+      ],
+      "emocion": [
+        "orden",
+        "control"
+      ],
+      "usos": [
+        "Registro automático de leads o cotizaciones",
+        "\"Todo queda anotado solo\""
+      ],
+      "usos_ampliados": [
+        "Reporte semanal automático",
+        "Inventario, pedidos, citas"
+      ],
+      "evitar": "Datos reales de clientes sin anonimizar.",
+      "sonido": "pops + exito",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Hoja que se llena sola",
+          "escena": "Tabla con filas que entran y total.",
+          "mejor_para": "registro, CRM simple"
+        }
+      ]
+    },
+    {
+      "id": "Navegador",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Pantallas simuladas",
+      "que_es": "Navegador: se escribe la dirección, barra de carga, esqueleto y aparece la página.",
+      "motion": [
+        "escribir",
+        "cargar",
+        "stagger"
+      ],
+      "necesita": [],
+      "props": "url, titulo, sub, boton, t0, style",
+      "duracion": "3–4 s",
+      "momento": [
+        "cta",
+        "demo_landing"
+      ],
+      "emocion": [
+        "facilidad",
+        "accion"
+      ],
+      "usos": [
+        "Mostrar la página del formulario (CTA)",
+        "\"Entra a…\""
+      ],
+      "usos_ampliados": [
+        "Landing de la cohorte",
+        "Antes/después de una página de cliente"
+      ],
+      "evitar": "Dominios reales que no son tuyos.",
+      "sonido": "teclado + tecla + carga + whoosh + pops",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Navegador · escribe y carga",
+          "escena": "Página que carga con título, botón y tarjetas.",
+          "mejor_para": "CTA, landing"
+        }
+      ]
+    },
+    {
+      "id": "Flujo",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Pantallas simuladas",
+      "que_es": "Diagrama de automatización a pantalla completa: un pulso de luz viaja y enciende cada paso.",
+      "motion": [
+        "dibujar",
+        "pulso",
+        "stagger"
+      ],
+      "necesita": [],
+      "props": "nodos [{ic, t, sub}], variante (linea, ramas), t0, paso",
+      "duracion": "3–4 s",
+      "momento": [
+        "como_funciona",
+        "sistema"
+      ],
+      "emocion": [
+        "claridad",
+        "inteligencia"
+      ],
+      "usos": [
+        "Explicar el sistema consulta → cotización",
+        "Mostrar qué pasa cuando llega un cliente"
+      ],
+      "usos_ampliados": [
+        "Mapa del curso (módulo → resultado)",
+        "Embudo de la oferta paso a paso"
+      ],
+      "evitar": "Más de 5 nodos en línea.",
+      "sonido": "subida_ui por nodo + exito",
+      "variantes": [
+        {
+          "v": "linea",
+          "demo": "Flujo de automatización",
+          "escena": "5 pasos en fila vertical conectados.",
+          "mejor_para": "proceso lineal"
+        },
+        {
+          "v": "ramas",
+          "demo": "Flujo · se divide en ramas",
+          "escena": "Un paso que se divide en tres caminos.",
+          "mejor_para": "clasificación, decisiones"
+        }
+      ]
+    },
+    {
+      "id": "AppCodigo",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Pantallas simuladas",
+      "que_es": "Editor de código: líneas viejas se tachan y se van, nuevas se escriben (diff).",
+      "motion": [
+        "escribir",
+        "colapsar",
+        "flash"
+      ],
+      "necesita": [],
+      "props": "lineas [{txt, tipo: +|-}], archivo, t0, cps",
+      "duracion": "3–4 s",
+      "momento": [
+        "demo",
+        "correccion"
+      ],
+      "emocion": [
+        "tecnico",
+        "mejora"
+      ],
+      "usos": [
+        "Mostrar cómo la IA corrige algo",
+        "Antes/después técnico"
+      ],
+      "usos_ampliados": [
+        "Cambiar un prompt o una regla de configuración",
+        "Editar texto de un mensaje automático"
+      ],
+      "evitar": "Público no técnico: preferir chat o formulario.",
+      "sonido": "error + whoosh + teclado + exito",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Código que se corrige solo",
+          "escena": "Archivo con líneas rojas que se van y verdes que se escriben.",
+          "mejor_para": "correcciones"
+        }
+      ]
+    },
+    {
+      "id": "AppFormulario",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Pantallas simuladas",
+      "que_es": "Formulario que se llena solo campo por campo y botón que se presiona → ✓ Enviada.",
+      "motion": [
+        "escribir",
+        "foco",
+        "presionar"
+      ],
+      "necesita": [],
+      "props": "campos [[etiqueta, valor]], titulo, boton, t0 · tiemposFormulario()",
+      "duracion": "2.5–3.5 s",
+      "momento": [
+        "cta",
+        "demo"
+      ],
+      "emocion": [
+        "facilidad"
+      ],
+      "usos": [
+        "Mostrar lo fácil que es llenar el formulario (CTA)",
+        "Cotizador automático"
+      ],
+      "usos_ampliados": [
+        "Registro a la cohorte",
+        "Alta de cliente en el CRM"
+      ],
+      "evitar": "Datos personales reales.",
+      "sonido": "teclado por campo + clic_mouse + exito",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Formulario que se llena solo",
+          "escena": "Formulario claro llenándose.",
+          "mejor_para": "CTA"
+        }
+      ]
+    },
+    {
+      "id": "AppCRM",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Pantallas simuladas",
+      "que_es": "Tablero tipo CRM: tarjetas de clientes que avanzan solas de columna (consulta → cotizado → ganado).",
+      "motion": [
+        "mover",
+        "levantar",
+        "contar"
+      ],
+      "necesita": [],
+      "props": "columnas, tarjetas [{n, m, ruta:[{t, col, fila}]}]",
+      "duracion": "3–4 s",
+      "momento": [
+        "resultado",
+        "sistema"
+      ],
+      "emocion": [
+        "progreso",
+        "control"
+      ],
+      "usos": [
+        "\"De consulta a cotización\" visual",
+        "Seguimiento automático"
+      ],
+      "usos_ampliados": [
+        "Pipeline de ventas de un cliente real (anonimizado)",
+        "Progreso de alumnos"
+      ],
+      "evitar": "Nombres reales de clientes sin permiso.",
+      "sonido": "swipe por movimiento + kaching/moneda al ganar",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "CRM · de consulta a cotización",
+          "escena": "3 columnas con tarjetas que se mueven a Ganado.",
+          "mejor_para": "pipeline"
+        }
+      ]
+    },
+    {
+      "id": "AppMensajes",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Pantallas simuladas",
+      "que_es": "Chat de mensajería genérico (sin logos): mensajes del cliente, nota de voz, 'escribiendo…' y respuesta automática.",
+      "motion": [
+        "pop",
+        "typing_dots",
+        "onda_voz"
+      ],
+      "necesita": [],
+      "props": "contacto, mensajes [{t, de, txt|voz, etiqueta}]",
+      "duracion": "3–4 s",
+      "momento": [
+        "demo",
+        "dolor",
+        "resultado"
+      ],
+      "emocion": [
+        "cercania",
+        "rapidez"
+      ],
+      "usos": [
+        "Respuesta automática en segundos",
+        "El cliente que pregunta precio"
+      ],
+      "usos_ampliados": [
+        "Mensaje a las 11 p.m. que nadie contesta (dolor)",
+        "Seguimiento al día siguiente"
+      ],
+      "evitar": "Copiar la interfaz exacta de WhatsApp (marca).",
+      "sonido": "mensaje_recibido/enviado",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Mensajes · respuesta automática",
+          "escena": "Chat con nota de voz y respuesta automática.",
+          "mejor_para": "atención automática"
+        }
+      ]
+    },
+    {
+      "id": "Cursor",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Efectos de pantalla",
+      "que_es": "Cursor gigante con brillo que se mueve por claves y hace onda en cada clic (flecha o foco de presentación).",
+      "motion": [
+        "seguir",
+        "presionar",
+        "onda"
+      ],
+      "necesita": [],
+      "props": "claves [{t, x, y}], clics [s], variante, tam",
+      "duracion": "lo que dure la demo",
+      "momento": [
+        "demo",
+        "tutorial"
+      ],
+      "emocion": [
+        "claridad"
+      ],
+      "usos": [
+        "Guiar la vista en una grabación de pantalla real",
+        "Tutorial de dónde dar clic"
+      ],
+      "usos_ampliados": [
+        "Sobre capturas estáticas para que parezcan demo",
+        "Foco de presentación en slides"
+      ],
+      "evitar": "Movimientos rápidos sin pausa antes del clic.",
+      "sonido": "clic_mouse / clic_suave + tap",
+      "variantes": [
+        {
+          "v": "flecha",
+          "demo": "Cursor gigante con clics",
+          "escena": "Flecha blanca grande con onda de color al clic.",
+          "mejor_para": "tutoriales"
+        },
+        {
+          "v": "foco",
+          "demo": "Cursor · foco de presentación",
+          "escena": "Círculo de luz que sigue y pulsa.",
+          "mejor_para": "presentaciones, VSL"
+        }
+      ]
+    },
+    {
+      "id": "ZoomSigue",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Efectos de pantalla",
+      "que_es": "Cámara que acerca y sigue la acción sobre una pantalla grande (simulada o grabación real 1920×1080), con desenfoque de movimiento y sin bordes vacíos.",
+      "motion": [
+        "push_in",
+        "seguir",
+        "pull_out",
+        "motion_blur"
+      ],
+      "necesita": [
+        "grabacion_pantalla (opcional)"
+      ],
+      "props": "ancho, alto, claves [{t, x, y, z}], vw, vh",
+      "duracion": "toda la demo",
+      "momento": [
+        "demo",
+        "tutorial"
+      ],
+      "emocion": [
+        "claridad",
+        "profesional"
+      ],
+      "usos": [
+        "Hacer legible en celular una grabación horizontal",
+        "Seguir clics de un tutorial"
+      ],
+      "usos_ampliados": [
+        "Convertir PREP01 (demo de fábrica) en reels verticales",
+        "Recorrer una landing o un documento largo"
+      ],
+      "evitar": "Acercar a más de 2.5× (se pixelea).",
+      "sonido": "zoomin / zoomout + clics",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Zoom que sigue al cursor",
+          "escena": "Escritorio que se acerca a cada campo del formulario.",
+          "mejor_para": "tutoriales verticales"
+        }
+      ]
+    },
+    {
+      "id": "Foco",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Efectos de pantalla",
+      "que_es": "Resaltar una zona: oscurecer todo lo demás, o dibujar un recuadro con flecha y nota.",
+      "motion": [
+        "spotlight",
+        "dibujar",
+        "pop"
+      ],
+      "necesita": [],
+      "props": "x, y, w, h, t0, t1, nota, variante, notaAbajo",
+      "duracion": "1–2 s",
+      "momento": [
+        "enfasis",
+        "tutorial"
+      ],
+      "emocion": [
+        "atencion"
+      ],
+      "usos": [
+        "\"Aquí das clic\"",
+        "Señalar el total o el dato clave"
+      ],
+      "usos_ampliados": [
+        "Sobre capturas de resultados reales",
+        "Sobre contratos/facturas"
+      ],
+      "evitar": "Varios focos a la vez.",
+      "sonido": "golpe_seco / marcador",
+      "variantes": [
+        {
+          "v": "oscurecer",
+          "demo": "Foco · se apaga todo lo demás",
+          "escena": "Todo se oscurece menos la zona con borde de luz.",
+          "mejor_para": "dato clave"
+        },
+        {
+          "v": "recuadro",
+          "demo": "Foco · recuadro con nota",
+          "escena": "Recuadro dibujado a mano con flecha y nota.",
+          "mejor_para": "tutorial"
+        }
+      ]
+    },
+    {
+      "id": "Presentacion3D",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Efectos de pantalla",
+      "que_es": "Presentar ventanas en 3D: inclinada flotando, pila que rota, o despiece en capas.",
+      "motion": [
+        "3d_tilt",
+        "flotar",
+        "pila",
+        "despiece"
+      ],
+      "necesita": [],
+      "props": "variante, capas [ReactNode], ancho, alto, top",
+      "duracion": "2–4 s",
+      "momento": [
+        "producto",
+        "transicion",
+        "resumen"
+      ],
+      "emocion": [
+        "premium",
+        "producto"
+      ],
+      "usos": [
+        "Presentar una herramienta como producto",
+        "Mostrar 3 pantallas del sistema"
+      ],
+      "usos_ampliados": [
+        "Despiece para explicar 'qué hay dentro'",
+        "Pila para recorrer módulos del curso"
+      ],
+      "evitar": "Texto que debe leerse en detalle (el 3D lo distorsiona).",
+      "sonido": "aire + swipe / whoosh_largo",
+      "variantes": [
+        {
+          "v": "inclinada",
+          "demo": "Ventana inclinada 3D",
+          "escena": "Ventana flotando en perspectiva con brillo abajo.",
+          "mejor_para": "producto"
+        },
+        {
+          "v": "pila",
+          "demo": "Pila de ventanas",
+          "escena": "Tres ventanas apiladas que rotan al frente.",
+          "mejor_para": "varias herramientas"
+        },
+        {
+          "v": "despiece",
+          "demo": "Despiece en capas",
+          "escena": "Las capas se separan en isométrico.",
+          "mejor_para": "qué hay dentro"
+        }
+      ]
+    },
+    {
+      "id": "CamaraYPantalla",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Tú + la pantalla",
+      "que_es": "Tú junto a la pantalla: cámara burbuja, pantalla dividida, o tú recortado delante.",
+      "motion": [
+        "pop",
+        "composicion",
+        "oclusion"
+      ],
+      "necesita": [
+        "toma",
+        "persona_webm (delante)"
+      ],
+      "props": "pantalla (ReactNode), variante, desde, caraY",
+      "duracion": "toda la demo",
+      "momento": [
+        "tutorial",
+        "demo",
+        "vsl"
+      ],
+      "emocion": [
+        "cercania",
+        "confianza"
+      ],
+      "usos": [
+        "Tutorial donde se te ve la cara",
+        "VSL mostrando la prueba"
+      ],
+      "usos_ampliados": [
+        "Reacción a un resultado",
+        "Revisión en vivo de la página de un alumno"
+      ],
+      "evitar": "Burbuja tapando información de la pantalla.",
+      "sonido": "pop_ui / whoosh_corto",
+      "variantes": [
+        {
+          "v": "burbuja",
+          "demo": "Cámara burbuja sobre la pantalla",
+          "escena": "Círculo con tu cara abajo a la izquierda.",
+          "mejor_para": "tutoriales"
+        },
+        {
+          "v": "dividida",
+          "demo": "Pantalla dividida (tú abajo)",
+          "escena": "Pantalla arriba, tú abajo con línea de luz.",
+          "mejor_para": "reels verticales de demo"
+        },
+        {
+          "v": "delante",
+          "demo": "Tú delante de la pantalla",
+          "escena": "Tú recortado delante de la pantalla, estilo presentador.",
+          "mejor_para": "VSL, autoridad"
+        }
+      ]
+    },
+    {
+      "id": "AManoVsIA",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Apoyos para enseñar",
+      "que_es": "Dos paneles: a mano (lento, reloj corriendo) contra con IA (listo en segundos).",
+      "motion": [
+        "comparar",
+        "contar",
+        "escribir"
+      ],
+      "necesita": [],
+      "props": "tarea, antes, despues",
+      "duracion": "2.5–4 s",
+      "momento": [
+        "dolor_vs_solucion",
+        "gancho"
+      ],
+      "emocion": [
+        "contraste",
+        "alivio"
+      ],
+      "usos": [
+        "Mostrar el antes/después del proceso",
+        "Gancho de contraste"
+      ],
+      "usos_ampliados": [
+        "Cualquier tarea: responder, cotizar, dar seguimiento, reportar"
+      ],
+      "evitar": "Exagerar tiempos que no son reales.",
+      "sonido": "tic_tac + subida_ui + exito",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "A mano vs. con IA",
+          "escena": "Panel rojo lento arriba, panel cian 'Listo.' abajo.",
+          "mejor_para": "contraste"
+        }
+      ]
+    },
+    {
+      "id": "Atajo",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Apoyos para enseñar",
+      "que_es": "Teclas 3D gigantes que aparecen y se presionan (Ctrl + Enter).",
+      "motion": [
+        "pop",
+        "presionar"
+      ],
+      "necesita": [],
+      "props": "teclas, t0, y",
+      "duracion": "1–2 s",
+      "momento": [
+        "tutorial"
+      ],
+      "emocion": [
+        "claridad"
+      ],
+      "usos": [
+        "Enseñar un atajo de teclado"
+      ],
+      "usos_ampliados": [
+        "Acciones clave (\"Enter y listo\")",
+        "Gamificar pasos"
+      ],
+      "evitar": "Más de 3 teclas.",
+      "sonido": "pop por tecla + tecla al presionar",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Atajo de teclado",
+          "escena": "Teclas blancas Ctrl + Enter sobre un editor.",
+          "mejor_para": "tutoriales"
+        }
+      ]
+    },
+    {
+      "id": "BarraPasos",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Apoyos para enseñar",
+      "que_es": "Barra de pasos arriba: puntos que se llenan y 'PASO 2 DE 4 · …'.",
+      "motion": [
+        "llenar",
+        "pop"
+      ],
+      "necesita": [],
+      "props": "pasos, actual, t0, y",
+      "duracion": "todo el paso",
+      "momento": [
+        "tutorial",
+        "retencion"
+      ],
+      "emocion": [
+        "progreso",
+        "orden"
+      ],
+      "usos": [
+        "Ubicar al espectador en un tutorial largo"
+      ],
+      "usos_ampliados": [
+        "Barra de progreso de un VSL (retención)",
+        "Módulos del curso"
+      ],
+      "evitar": "Tapar la zona superior si hay texto importante.",
+      "sonido": "whoosh_corto + subida_ui",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Barra de pasos",
+          "escena": "Stepper de 4 pasos sobre una ventana de chat.",
+          "mejor_para": "tutoriales"
+        }
+      ]
+    },
+    {
+      "id": "TiempoAhorrado",
+      "arsenal": "pantalla",
+      "archivo": "pantalla.tsx",
+      "grupo": "Apoyos para enseñar",
+      "que_es": "El tiempo de antes se tacha y aparece el nuevo, con barras y porcentaje.",
+      "motion": [
+        "tachar",
+        "pop",
+        "crecer"
+      ],
+      "necesita": [
+        "datos_reales"
+      ],
+      "props": "antes, ahora, por, pct, ratio",
+      "duracion": "2.5–3.5 s",
+      "momento": [
+        "resultado",
+        "beneficio"
+      ],
+      "emocion": [
+        "alivio",
+        "impacto"
+      ],
+      "usos": [
+        "Beneficio en tiempo de forma visual"
+      ],
+      "usos_ampliados": [
+        "Dinero, clientes, horas de sueño, tiempo de respuesta"
+      ],
+      "evitar": "Porcentajes no comprobados.",
+      "sonido": "lapiz + golpe_grave + subida_ui + sello",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Tiempo ahorrado",
+          "escena": "2 h 15 min tachado → 4 min gigante, barras y −97 %.",
+          "mejor_para": "beneficio"
+        }
+      ]
+    },
+    {
+      "id": "Comprobante",
+      "arsenal": "prueba",
+      "archivo": "prueba.tsx",
+      "grupo": "Comprobantes",
+      "que_es": "Comprobantes de dinero: ticket que se imprime, factura que llega, recibo digital de pago.",
+      "motion": [
+        "imprimir",
+        "deslizar",
+        "sello",
+        "dibujar_check",
+        "contar"
+      ],
+      "necesita": [
+        "datos_reales"
+      ],
+      "props": "variante, negocio, cliente, conceptos [[desc, cant, precio]], folio, sello",
+      "duracion": "2.5–3.5 s",
+      "momento": [
+        "prueba",
+        "resultado",
+        "cta"
+      ],
+      "emocion": [
+        "credibilidad",
+        "exito"
+      ],
+      "usos": [
+        "Mostrar una venta real (anonimizada)",
+        "\"Así se ve la cotización que manda el sistema\""
+      ],
+      "usos_ampliados": [
+        "Ticket de lo que cuesta NO tener el sistema",
+        "Factura de la cohorte (qué incluye)",
+        "Recibo de pago al inscribirse"
+      ],
+      "evitar": "Facturas con datos fiscales reales; imitar a un banco o al SAT.",
+      "sonido": "impresora_ticket + sello · contador + marcador · exito + kaching",
+      "variantes": [
+        {
+          "v": "ticket",
+          "demo": "Ticket que se imprime + PAGADO",
+          "escena": "Ticket térmico sale de una ranura y recibe sello.",
+          "mejor_para": "ventas pequeñas, tono cercano"
+        },
+        {
+          "v": "factura",
+          "demo": "Factura que llega + sello",
+          "escena": "Hoja de factura, total resaltado, sello PAGADA.",
+          "mejor_para": "B2B, montos altos"
+        },
+        {
+          "v": "recibo",
+          "demo": "Pago recibido (recibo digital)",
+          "escena": "Tarjeta con check animado y monto que cuenta.",
+          "mejor_para": "pagos digitales"
+        }
+      ]
+    },
+    {
+      "id": "Ventas",
+      "arsenal": "prueba",
+      "archivo": "prueba.tsx",
+      "grupo": "Ventas",
+      "que_es": "Ventas que suben: tablero con gráfica y KPIs, odómetro gigante, o barra a la meta con confeti.",
+      "motion": [
+        "contar",
+        "dibujar",
+        "odometro",
+        "confeti",
+        "sacudida"
+      ],
+      "necesita": [
+        "datos_reales"
+      ],
+      "props": "variante, monto, meta, etiqueta, crecimiento, serie",
+      "duracion": "2.5–3.5 s",
+      "momento": [
+        "resultado",
+        "prueba",
+        "gancho"
+      ],
+      "emocion": [
+        "exito",
+        "ambicion"
+      ],
+      "usos": [
+        "Resultado de un cliente o tuyo",
+        "Gancho con un número grande"
+      ],
+      "usos_ampliados": [
+        "Meta de inscripciones de la cohorte (10 lugares)",
+        "Contador de leads del mes"
+      ],
+      "evitar": "Promesas de ingresos (políticas de anuncios) y números no comprobables.",
+      "sonido": "contador + subida_ui · riser + confeti",
+      "variantes": [
+        {
+          "v": "tablero",
+          "demo": "Tablero de ventas",
+          "escena": "Dashboard con monto, curva y 3 KPIs.",
+          "mejor_para": "resultados completos"
+        },
+        {
+          "v": "contador",
+          "demo": "Contador odómetro",
+          "escena": "Monto gigante con dígitos girando y +38 %.",
+          "mejor_para": "gancho numérico"
+        },
+        {
+          "v": "meta",
+          "demo": "Meta superada + confeti",
+          "escena": "Barra que pasa la meta y explota en confeti.",
+          "mejor_para": "celebración, logros"
+        }
+      ]
+    },
+    {
+      "id": "PagosRecibidos",
+      "arsenal": "prueba",
+      "archivo": "prueba.tsx",
+      "grupo": "Pagos",
+      "que_es": "Pagos llegando: notificaciones en un celular bloqueado sumando el total, o lluvia de monedas que se apila.",
+      "motion": [
+        "stagger",
+        "caer",
+        "rebote",
+        "contar"
+      ],
+      "necesita": [
+        "datos_reales"
+      ],
+      "props": "variante, pagos [{de, monto}], paso",
+      "duracion": "3–3.5 s",
+      "momento": [
+        "resultado",
+        "deseo"
+      ],
+      "emocion": [
+        "deseo",
+        "exito"
+      ],
+      "usos": [
+        "Mostrar que el sistema genera ventas"
+      ],
+      "usos_ampliados": [
+        "Notificaciones de leads (no de dinero) para anuncios más seguros",
+        "Pedidos de una tienda"
+      ],
+      "evitar": "Montos inventados; imitar notificaciones de un banco real.",
+      "sonido": "notificacion + moneda · monedas + kaching",
+      "variantes": [
+        {
+          "v": "notificaciones",
+          "demo": "Pagos llegando al celular",
+          "escena": "Celular con hora y pagos apilándose.",
+          "mejor_para": "deseo, resultado"
+        },
+        {
+          "v": "monedas",
+          "demo": "Lluvia de monedas",
+          "escena": "Monedas doradas cayendo y apilándose con total.",
+          "mejor_para": "tono divertido"
+        }
+      ]
+    },
+    {
+      "id": "Resenas",
+      "arsenal": "prueba",
+      "archivo": "prueba.tsx",
+      "grupo": "Reseñas",
+      "que_es": "Reseñas: tarjetas que llegan con estrellas, muro de reseñas con el promedio, o calificación gigante con barras.",
+      "motion": [
+        "deslizar",
+        "llenar_estrellas",
+        "scroll_infinito",
+        "contar"
+      ],
+      "necesita": [
+        "datos_reales"
+      ],
+      "props": "variante, resenas [{n, txt, cuando, est}], promedio, total",
+      "duracion": "3–3.5 s",
+      "momento": [
+        "prueba_social",
+        "cierre"
+      ],
+      "emocion": [
+        "confianza"
+      ],
+      "usos": [
+        "Prueba social antes del CTA"
+      ],
+      "usos_ampliados": [
+        "Reseñas de Google del negocio del alumno",
+        "Comentarios de la primera cohorte"
+      ],
+      "evitar": "Reseñas inventadas en videos publicados (ilegal/engañoso).",
+      "sonido": "whoosh + estrellas · golpe_seco + estrellas",
+      "variantes": [
+        {
+          "v": "tarjetas",
+          "demo": "Reseñas que llegan",
+          "escena": "4 tarjetas que entran alternadas.",
+          "mejor_para": "testimonios cortos"
+        },
+        {
+          "v": "muro",
+          "demo": "Muro de reseñas",
+          "escena": "Columnas de reseñas subiendo con 4.9 al centro.",
+          "mejor_para": "volumen de clientes"
+        },
+        {
+          "v": "calificacion",
+          "demo": "Calificación gigante",
+          "escena": "4.9 enorme, estrellas y barras por estrella.",
+          "mejor_para": "promedio"
+        }
+      ]
+    },
+    {
+      "id": "Testimonio",
+      "arsenal": "prueba",
+      "archivo": "prueba.tsx",
+      "grupo": "Testimonios",
+      "que_es": "Testimonio con la frase clave marcada: cita tipográfica, captura de chat con zoom, o correo con círculo.",
+      "motion": [
+        "escribir_palabras",
+        "marcatextos",
+        "push_in",
+        "dibujar"
+      ],
+      "necesita": [
+        "datos_reales"
+      ],
+      "props": "variante, antes, clave, despues, nombre, negocio",
+      "duracion": "3–3.5 s",
+      "momento": [
+        "prueba_social",
+        "objecion"
+      ],
+      "emocion": [
+        "confianza",
+        "empatia"
+      ],
+      "usos": [
+        "Mensaje real de un cliente con la frase importante resaltada"
+      ],
+      "usos_ampliados": [
+        "Responder una objeción con un testimonio",
+        "Serie 'lo que me escribieron esta semana'"
+      ],
+      "evitar": "Inventar testimonios; mostrar datos personales sin permiso.",
+      "sonido": "marcador · mensaje_recibido + zoomin · lapiz",
+      "variantes": [
+        {
+          "v": "cita",
+          "demo": "Cita con marcatextos",
+          "escena": "Comillas grandes y frase serif con marcatextos.",
+          "mejor_para": "elegante"
+        },
+        {
+          "v": "chat",
+          "demo": "Captura de chat resaltada",
+          "escena": "Chat del cliente, zoom y frase marcada.",
+          "mejor_para": "auténtico"
+        },
+        {
+          "v": "correo",
+          "demo": "Correo con círculo y marcatextos",
+          "escena": "Correo con frase resaltada y círculo rojo.",
+          "mejor_para": "B2B"
+        }
+      ]
+    },
+    {
+      "id": "Comparar",
+      "arsenal": "prueba",
+      "archivo": "prueba.tsx",
+      "grupo": "Números",
+      "que_es": "Comparar números: métricas antes → después, deslizador que revela la gráfica nueva, o embudo de ventas.",
+      "motion": [
+        "contar",
+        "tachar",
+        "revelar",
+        "embudo"
+      ],
+      "necesita": [
+        "datos_reales"
+      ],
+      "props": "variante, metricas [{n, antes, despues, fmt, menosEsMejor}], etapas, serieAntes, serieDespues",
+      "duracion": "3–3.5 s",
+      "momento": [
+        "resultado",
+        "diagnostico"
+      ],
+      "emocion": [
+        "claridad",
+        "impacto"
+      ],
+      "usos": [
+        "Caso de éxito en números",
+        "Diagnóstico del embudo de un negocio"
+      ],
+      "usos_ampliados": [
+        "Dónde se pierden los clientes (embudo)",
+        "Comparar 2 meses"
+      ],
+      "evitar": "Escalas engañosas.",
+      "sonido": "whoosh + lapiz + subida_ui · swipe · golpe_suave + kaching",
+      "variantes": [
+        {
+          "v": "columnas",
+          "demo": "Antes → después (métricas)",
+          "escena": "4 filas, número viejo tachado, nuevo cuenta (×N, −%).",
+          "mejor_para": "caso de éxito"
+        },
+        {
+          "v": "deslizador",
+          "demo": "Deslizador antes / después",
+          "escena": "Barra que barre revelando barras más altas.",
+          "mejor_para": "comparación visual"
+        },
+        {
+          "v": "embudo",
+          "demo": "Embudo de ventas",
+          "escena": "Embudo visitas → consultas → cotizaciones → ventas con %.",
+          "mejor_para": "diagnóstico"
+        }
+      ]
+    },
+    {
+      "id": "Calculadora",
+      "arsenal": "prueba",
+      "archivo": "prueba.tsx",
+      "grupo": "Números",
+      "que_es": "Calculadora de resultados (datos → total) o 'dinero que se te escapa' con contador rojo.",
+      "motion": [
+        "contar",
+        "stagger",
+        "caer"
+      ],
+      "necesita": [
+        "datos_reales o 'ejemplo'"
+      ],
+      "props": "variante, datos [[k, v]], resultado, titulo, pie",
+      "duracion": "3–3.5 s",
+      "momento": [
+        "dolor",
+        "oferta",
+        "roi"
+      ],
+      "emocion": [
+        "urgencia",
+        "logica"
+      ],
+      "usos": [
+        "Justificar el precio (ROI)",
+        "Costo de no responder a tiempo"
+      ],
+      "usos_ampliados": [
+        "Calculadora interactiva en landing (misma lógica)",
+        "Escenarios pesimista/optimista"
+      ],
+      "evitar": "Presentar como garantía de resultados.",
+      "sonido": "tecla + contador + kaching · tic_tac + pulso_tension",
+      "variantes": [
+        {
+          "v": "roi",
+          "demo": "Calculadora de resultados",
+          "escena": "Datos que entran y resultado gigante.",
+          "mejor_para": "lógica de compra"
+        },
+        {
+          "v": "fuga",
+          "demo": "Dinero que se escapa",
+          "escena": "Contador rojo subiendo con $ cayendo.",
+          "mejor_para": "dolor, urgencia"
+        }
+      ]
+    },
+    {
+      "id": "Sello",
+      "arsenal": "prueba",
+      "archivo": "prueba.tsx",
+      "grupo": "Sellos",
+      "que_es": "Sello de tinta que cae de golpe (PAGADO, VENDIDO…) o insignia circular de garantía que gira.",
+      "motion": [
+        "sello",
+        "sacudida",
+        "girar"
+      ],
+      "necesita": [],
+      "props": "variante, texto, centro, sub, color, fondo · SelloTinta suelto",
+      "duracion": "1.5–2.5 s",
+      "momento": [
+        "remate",
+        "garantia",
+        "cta"
+      ],
+      "emocion": [
+        "seguridad",
+        "cierre"
+      ],
+      "usos": [
+        "Remate de una venta",
+        "Mostrar garantía"
+      ],
+      "usos_ampliados": [
+        "AGOTADO / ÚLTIMOS LUGARES (escasez real)",
+        "APROBADO, VERIFICADO"
+      ],
+      "evitar": "Escasez falsa.",
+      "sonido": "whoosh_reverso + sello + golpe_grave",
+      "variantes": [
+        {
+          "v": "PAGADO",
+          "demo": "Sello PAGADO de golpe",
+          "escena": "Pedido sobre papel, sello rojo con sacudida.",
+          "mejor_para": "venta"
+        },
+        {
+          "v": "VENDIDO",
+          "demo": "Sello VENDIDO",
+          "escena": "Igual en color de acento.",
+          "mejor_para": "cierre"
+        },
+        {
+          "v": "insignia",
+          "demo": "Insignia de garantía",
+          "escena": "Sello circular girando '30 DÍAS'.",
+          "mejor_para": "garantía"
+        }
+      ]
+    },
+    {
+      "id": "Clientes",
+      "arsenal": "prueba",
+      "archivo": "prueba.tsx",
+      "grupo": "Clientes",
+      "que_es": "Volumen: rejilla de clientes que se llena con contador, o fajo de billetes que crece.",
+      "motion": [
+        "stagger",
+        "contar",
+        "caer"
+      ],
+      "necesita": [
+        "datos_reales"
+      ],
+      "props": "variante, total, texto, monto",
+      "duracion": "2.5–3.5 s",
+      "momento": [
+        "prueba_social",
+        "resultado"
+      ],
+      "emocion": [
+        "pertenencia",
+        "abundancia"
+      ],
+      "usos": [
+        "\"+127 negocios ya lo usan\"",
+        "Ganancias del mes"
+      ],
+      "usos_ampliados": [
+        "Lugares ocupados de la cohorte (7/10)",
+        "Comunidad de alumnos"
+      ],
+      "evitar": "Cifras infladas.",
+      "sonido": "contador + burbujas + exito · billete",
+      "variantes": [
+        {
+          "v": "avatares",
+          "demo": "Contador de clientes",
+          "escena": "Rejilla de avatares con +127.",
+          "mejor_para": "comunidad"
+        },
+        {
+          "v": "billetes",
+          "demo": "Billetes que se apilan",
+          "escena": "Billetes genéricos cayendo y monto.",
+          "mejor_para": "ganancias"
+        }
+      ]
+    },
+    {
+      "id": "RayosX",
+      "arsenal": "firma",
+      "archivo": "firma.tsx",
+      "grupo": "Firma (tu silueta)",
+      "que_es": "Una franja de escáner recorre tu cuerpo y por dentro se ve 'el sistema' (rayos X en color de marca, cuadrícula o código).",
+      "motion": [
+        "escaner",
+        "mascara_silueta",
+        "loop"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "variante, textos, desde",
+      "duracion": "2–3.5 s",
+      "momento": [
+        "ia",
+        "explicar_sistema",
+        "gancho"
+      ],
+      "emocion": [
+        "tecnologia",
+        "sorpresa"
+      ],
+      "usos": [
+        "\"Te voy a mostrar lo que hay detrás\"",
+        "Hablar de IA o de automatización"
+      ],
+      "usos_ampliados": [
+        "Escanear tu negocio (\"diagnóstico\")",
+        "Revelar el 'código' de un método",
+        "Gancho visual tech"
+      ],
+      "evitar": "Tramos con mucho movimiento de manos (el escáner se vuelve ruido).",
+      "sonido": "estatica + riser corto + golpe_suave",
+      "variantes": [
+        {
+          "v": "escaner",
+          "demo": "Rayos X · escáner",
+          "escena": "Tu cuerpo en negativo cian con cuadrícula dentro de la franja.",
+          "mejor_para": "IA, diagnóstico"
+        },
+        {
+          "v": "sistema",
+          "demo": "Rayos X · el sistema dentro de ti",
+          "escena": "Dentro de tu silueta corren líneas de código del sistema.",
+          "mejor_para": "\"así funciona por dentro\""
+        }
+      ]
+    },
+    {
+      "id": "SiluetaVentana",
+      "arsenal": "firma",
+      "archivo": "firma.tsx",
+      "grupo": "Firma (tu silueta)",
+      "que_es": "Doble exposición: tu silueta se vuelve una ventana a otro video o a un degradado de marca, sobre fondo oscuro.",
+      "motion": [
+        "mascara_silueta",
+        "revelar"
+      ],
+      "necesita": [
+        "persona_webm",
+        "clips"
+      ],
+      "props": "variante (clip|color), clip, texto",
+      "duracion": "2.5–4 s",
+      "momento": [
+        "historia",
+        "transicion",
+        "presentacion"
+      ],
+      "emocion": [
+        "premium",
+        "emocion"
+      ],
+      "usos": [
+        "Mostrar tu fábrica o tu trabajo DENTRO de ti",
+        "Apertura de marca personal"
+      ],
+      "usos_ampliados": [
+        "\"Esto llevo dentro\": tus clientes, tu ciudad",
+        "Transición poética entre capítulos",
+        "Portada de serie"
+      ],
+      "evitar": "Clips con mucho texto propio (no se lee dentro de la silueta).",
+      "sonido": "whoosh_reverso + brillo",
+      "variantes": [
+        {
+          "v": "clip",
+          "demo": "Silueta-ventana · otro video dentro de ti",
+          "escena": "Tu silueta deja ver otro video dentro.",
+          "mejor_para": "historia"
+        },
+        {
+          "v": "color",
+          "demo": "Silueta-ventana · color de marca",
+          "escena": "Tu silueta en degradado de marca con título.",
+          "mejor_para": "portadas"
+        }
+      ]
+    },
+    {
+      "id": "PersonaASCII",
+      "arsenal": "firma",
+      "archivo": "firma.tsx",
+      "grupo": "Firma (tu silueta)",
+      "que_es": "\"La IA te está leyendo\": te conviertes en letras (o en trama de puntos) con un barrido y luego vuelves.",
+      "motion": [
+        "ascii",
+        "mascara_silueta",
+        "glitch"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "variante (ascii|puntos), celda",
+      "duracion": "2–3.5 s",
+      "momento": [
+        "ia",
+        "transicion",
+        "gancho"
+      ],
+      "emocion": [
+        "tecnologia",
+        "misterio"
+      ],
+      "usos": [
+        "Hablar de cómo la IA 'entiende' a tus clientes",
+        "Transición a una parte técnica"
+      ],
+      "usos_ampliados": [
+        "Representar a tu clon de IA o agente",
+        "Glitch de marca al inicio de cada video"
+      ],
+      "evitar": "Usarlo más de una vez por video.",
+      "sonido": "glitch_corto + teclado",
+      "variantes": [
+        {
+          "v": "ascii",
+          "demo": "Tú en ASCII (la IA te lee)",
+          "escena": "Tu imagen hecha de caracteres cian, con 0 y 1 que titilan.",
+          "mejor_para": "IA"
+        },
+        {
+          "v": "puntos",
+          "demo": "Tú en puntos",
+          "escena": "Tu imagen como trama de puntos de color.",
+          "mejor_para": "estético, retro"
+        }
+      ]
+    },
+    {
+      "id": "MiniTu",
+      "arsenal": "firma",
+      "archivo": "firma.tsx",
+      "grupo": "Firma (tu silueta)",
+      "que_es": "Una versión pequeña de ti parada sobre una pantalla (tablero de ventas, terminal o cualquier contenido), presentándola.",
+      "motion": [
+        "miniatura",
+        "pop",
+        "flotar",
+        "seguimiento"
+      ],
+      "necesita": [
+        "persona_webm",
+        "track"
+      ],
+      "props": "variante (tablero|terminal), contenido, escala, x",
+      "duracion": "3–5 s",
+      "momento": [
+        "demo",
+        "resultado",
+        "producto"
+      ],
+      "emocion": [
+        "cercania",
+        "diversion"
+      ],
+      "usos": [
+        "Explicar un tablero o una pantalla sin perder tu cara",
+        "Presentar resultados"
+      ],
+      "usos_ampliados": [
+        "Tú caminando entre los pasos de un flujo",
+        "Mini tú sobre el producto o la factura"
+      ],
+      "evitar": "Escala muy pequeña (<0.3): no se reconoce la cara.",
+      "sonido": "burbuja + golpe_suave",
+      "variantes": [
+        {
+          "v": "tablero",
+          "demo": "Mini tú sobre el tablero",
+          "escena": "Tú pequeño frente al tablero de ventas.",
+          "mejor_para": "resultados"
+        },
+        {
+          "v": "terminal",
+          "demo": "Mini tú en la terminal",
+          "escena": "Tú pequeño junto a una terminal que trabaja.",
+          "mejor_para": "demos"
+        }
+      ]
+    },
+    {
+      "id": "SalirCelular",
+      "arsenal": "firma",
+      "archivo": "firma.tsx",
+      "grupo": "Firma (tu silueta)",
+      "que_es": "Empiezas dentro de un celular y 'brincas' afuera a tamaño completo.",
+      "motion": [
+        "salir_del_marco",
+        "pop",
+        "pull_out"
+      ],
+      "necesita": [
+        "persona_webm"
+      ],
+      "props": "texto",
+      "duracion": "2–2.5 s",
+      "momento": [
+        "gancho",
+        "transicion",
+        "redes"
+      ],
+      "emocion": [
+        "sorpresa",
+        "energia"
+      ],
+      "usos": [
+        "Gancho: \"esto no es otro post\"",
+        "Pasar de 'contenido' a 'conversación'"
+      ],
+      "usos_ampliados": [
+        "Inicio de serie",
+        "Responder a un comentario saliendo del teléfono"
+      ],
+      "evitar": "Tomas donde la cabeza está muy arriba del cuadro.",
+      "sonido": "pop_ui + whoosh_reverso + golpe_grave",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Salir del celular",
+          "escena": "Teléfono con tu video, sales de la pantalla.",
+          "mejor_para": "ganchos"
+        }
+      ]
+    },
+    {
+      "id": "Pensamientos",
+      "arsenal": "firma",
+      "archivo": "firma.tsx",
+      "grupo": "Firma (tu silueta)",
+      "que_es": "Burbujas o íconos que nacen detrás de tu cabeza y suben (pendientes, miedos, ideas).",
+      "motion": [
+        "oclusion",
+        "stagger",
+        "seguimiento"
+      ],
+      "necesita": [
+        "persona_webm",
+        "track"
+      ],
+      "props": "items, variante (burbujas|iconos)",
+      "duracion": "2.5–4 s",
+      "momento": [
+        "dolor",
+        "contexto",
+        "enumerar"
+      ],
+      "emocion": [
+        "empatia",
+        "humor"
+      ],
+      "usos": [
+        "El dueño saturado: \"¿ya contestaron?, cotizar, facturas…\"",
+        "Lo que piensa tu cliente"
+      ],
+      "usos_ampliados": [
+        "Ideas que llegan (versión positiva)",
+        "Objeciones del comprador"
+      ],
+      "evitar": "Textos largos en las burbujas (máx. 3 palabras).",
+      "sonido": "burbuja escalonada",
+      "variantes": [
+        {
+          "v": "burbujas",
+          "demo": "Pensamientos · burbujas",
+          "escena": "Burbujas de texto que suben desde detrás de tu cabeza.",
+          "mejor_para": "dolor"
+        },
+        {
+          "v": "iconos",
+          "demo": "Pensamientos · íconos",
+          "escena": "Íconos (correo, factura, reloj…) que suben.",
+          "mejor_para": "pendientes"
+        }
+      ]
+    },
+    {
+      "id": "FocoConfesion",
+      "arsenal": "firma",
+      "archivo": "firma.tsx",
+      "grupo": "Firma (tu silueta)",
+      "que_es": "Todo se oscurece y desatura menos tú (o tu cara), con un acercamiento lento: el momento importante.",
+      "motion": [
+        "spotlight",
+        "push_in",
+        "seguimiento"
+      ],
+      "necesita": [
+        "persona_webm",
+        "track"
+      ],
+      "props": "variante (persona|cara), texto",
+      "duracion": "2–4 s",
+      "momento": [
+        "confesion",
+        "remate",
+        "dolor"
+      ],
+      "emocion": [
+        "intimidad",
+        "seriedad"
+      ],
+      "usos": [
+        "\"Lo que nadie te dice…\"",
+        "La frase más importante del video"
+      ],
+      "usos_ampliados": [
+        "Contar un error personal",
+        "Antes del precio o la oferta"
+      ],
+      "evitar": "Usarlo en frases que no lo merecen.",
+      "sonido": "subdrop + latido o pulso",
+      "variantes": [
+        {
+          "v": "persona",
+          "demo": "Foco de confesión",
+          "escena": "Fondo apagado, tú iluminado con borde de luz.",
+          "mejor_para": "frases clave"
+        },
+        {
+          "v": "cara",
+          "demo": "Foco de confesión · solo la cara",
+          "escena": "Viñeta que deja solo tu cara iluminada.",
+          "mejor_para": "intimidad"
+        }
+      ]
+    },
+    {
+      "id": "CongeladoJugada",
+      "arsenal": "firma",
+      "archivo": "firma.tsx",
+      "grupo": "Firma (tu silueta)",
+      "que_es": "Se congela la imagen y se dibujan flechas y círculos sobre ti, como análisis deportivo.",
+      "motion": [
+        "congelar",
+        "dibujar",
+        "seguimiento"
+      ],
+      "necesita": [
+        "track"
+      ],
+      "props": "anotaciones [{tipo, texto, en: cabeza|mano|[x,y]}], titulo, cuadro",
+      "duracion": "2–3.5 s",
+      "momento": [
+        "explicar",
+        "humor",
+        "enfasis"
+      ],
+      "emocion": [
+        "humor",
+        "claridad"
+      ],
+      "usos": [
+        "\"Este soy yo haciendo TODO\"",
+        "Señalar un error común"
+      ],
+      "usos_ampliados": [
+        "Analizar el video de un cliente o competidor (con permiso)",
+        "Explicar postura o lenguaje corporal en ventas"
+      ],
+      "evitar": "Más de 3 anotaciones.",
+      "sonido": "tapestop + obturador + marcador",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Congelado con jugada",
+          "escena": "Imagen congelada, 'PAUSA.', círculo en la cara y flecha a la mano.",
+          "mejor_para": "humor y énfasis"
+        }
+      ]
+    },
+    {
+      "id": "EtiquetaSigue",
+      "arsenal": "firma",
+      "archivo": "firma.tsx",
+      "grupo": "Seguimiento (cara y manos)",
+      "que_es": "Etiqueta con línea guía pegada a tu cabeza: se mueve contigo.",
+      "motion": [
+        "seguimiento",
+        "dibujar",
+        "pop"
+      ],
+      "necesita": [
+        "track"
+      ],
+      "props": "texto, sub, lado",
+      "duracion": "2–4 s",
+      "momento": [
+        "presentacion",
+        "dato"
+      ],
+      "emocion": [
+        "profesional",
+        "claridad"
+      ],
+      "usos": [
+        "Nombre y cargo que siguen tu cabeza",
+        "Etiquetar a un invitado"
+      ],
+      "usos_ampliados": [
+        "Etiquetar objetos o personas en tomas de fábrica",
+        "Datos de un cliente en testimonios"
+      ],
+      "evitar": "Mucho texto en la etiqueta.",
+      "sonido": "pop_ui + whoosh",
+      "variantes": [
+        {
+          "v": "-",
+          "demo": "Etiqueta que sigue tu cabeza",
+          "escena": "Etiqueta oscura con borde cian unida a tu cabeza.",
+          "mejor_para": "presentaciones"
+        }
+      ]
+    },
+    {
+      "id": "TarjetaEnMano",
+      "arsenal": "firma",
+      "archivo": "firma.tsx",
+      "grupo": "Seguimiento (cara y manos)",
+      "que_es": "Una tarjeta (cotización, mensaje, dato) aparece flotando sobre tu mano y la sigue.",
+      "motion": [
+        "seguimiento",
+        "pop",
+        "flotar"
+      ],
+      "necesita": [
+        "track"
+      ],
+      "props": "variante (cotizacion|notificacion|dato), titulo, valor",
+      "duracion": "1.5–3 s",
+      "momento": [
+        "demo",
+        "resultado",
+        "prueba"
+      ],
+      "emocion": [
+        "magia",
+        "claridad"
+      ],
+      "usos": [
+        "\"Aquí está la cotización\" con la mano abierta",
+        "Mostrar un mensaje de cliente"
+      ],
+      "usos_ampliados": [
+        "Gesto de mano para hacer aparecer el precio",
+        "Tu producto 'en tu mano'"
+      ],
+      "evitar": "Si no hay mano visible, aparece abajo al centro.",
+      "sonido": "brillo + pop_ui (+ kaching)",
+      "variantes": [
+        {
+          "v": "cotizacion",
+          "demo": "Tarjeta en tu mano · cotización",
+          "escena": "Tarjeta de cotización flotando sobre tu mano.",
+          "mejor_para": "consulta → cotización"
+        },
+        {
+          "v": "notificacion",
+          "demo": "Tarjeta en tu mano · mensaje",
+          "escena": "Mensaje de cliente sobre tu mano.",
+          "mejor_para": "mensajes"
+        }
+      ]
+    }
+  ],
+  "piezas_sueltas": [
+    {
+      "n": "Rotulo",
+      "archivo": "pieza/registro.tsx",
+      "uso": "rótulo sobre la toma: pastilla (etiqueta), titular (frase con palabra resaltada), tercio (nombre y cargo), numero (cifra gigante). El más usado en piezas reales."
+    },
+    {
+      "n": "Pieza (plantilla universal)",
+      "archivo": "pieza/Pieza.tsx",
+      "uso": "video completo desde pieza.json: toma + efectos en el tiempo + subtítulos de marca + sonidos + música con ducking. Ver ARSENAL/PLANTILLA_PIEZA.md"
+    },
+    {
+      "n": "Odometro",
+      "archivo": "prueba.tsx",
+      "uso": "cualquier número que gira hasta su valor"
+    },
+    {
+      "n": "Confeti",
+      "archivo": "prueba.tsx",
+      "uso": "celebración en cualquier escena (t0, x, y)"
+    },
+    {
+      "n": "Marcador",
+      "archivo": "prueba.tsx",
+      "uso": "marcatextos sobre cualquier texto"
+    },
+    {
+      "n": "SelloTinta",
+      "archivo": "prueba.tsx",
+      "uso": "sello con textura de tinta en cualquier lugar"
+    },
+    {
+      "n": "Estrellas",
+      "archivo": "prueba.tsx",
+      "uso": "calificación con relleno parcial"
+    },
+    {
+      "n": "Ventana",
+      "archivo": "pantalla.tsx",
+      "uso": "marco de app/navegador para cualquier contenido"
+    },
+    {
+      "n": "TarjetaCotizacion",
+      "archivo": "pantalla.tsx",
+      "uso": "tarjeta de resultado con total y botón"
+    },
+    {
+      "n": "Garabato",
+      "archivo": "interfaz.tsx",
+      "uso": "trazo a mano en cualquier posición"
+    },
+    {
+      "n": "Destello / EtiquetaIA",
+      "archivo": "interfaz.tsx",
+      "uso": "flash y etiqueta de simulación"
+    },
+    {
+      "n": "PastillaPaso, BarraChat, TarjetaArchivo, MuroIconos, PersonaTarjeta",
+      "archivo": "layouts.tsx",
+      "uso": "piezas del estilo Apple"
+    },
+    {
+      "n": "Sonidos, pista, MusicaConDucking",
+      "archivo": "sonido.tsx",
+      "uso": "efectos de sonido y música que baja al hablar"
+    },
+    {
+      "n": "Subtitulos (15 estilos)",
+      "archivo": "pieza/Subtitulos.tsx",
+      "uso": "karaoke, golpe, caja, iconos, volumen, gigante, editorial, mano, decodificar, tachar, contador, 3d, bilingue + esquivar_cara y ocultar_en_pausas; catálogo SUB-Catalogo"
+    },
+    {
+      "n": "Acabado (Temblor, Destellos) + looks LUT",
+      "archivo": "pieza/Pieza.tsx + herramientas/looks.py",
+      "uso": "cámara en mano, destellos en cortes; color, grano, viñeta, halación y aberración en FFmpeg"
+    },
+    {
+      "n": "Fuentes",
+      "archivo": "fuentes.ts",
+      "uso": "25 fuentes libres por nombre corto (fuente('anton'))"
+    }
+  ]
+}

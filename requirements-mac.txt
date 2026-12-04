@@ -1,0 +1,33 @@
+# Paquetes de Python del estudio (Mac con chip Apple, Python 3.11). Versiones probadas.
+# Instalar:  uv pip install --python .venv/bin/python -r requirements-mac.txt
+# IA
+torch==2.8.0
+torchaudio==2.8.0
+transformers==4.57.6
+huggingface-hub==0.36.2
+# Transcribir (Whisper)
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+stable-ts==2.19.1
+# Cara, manos, gestos, visión
+mediapipe==1.2.3
+opencv-contrib-python==5.1.0.95
+# Audio
+librosa==0.11.0
+soundfile==0.14.0
+pyloudnorm==0.2.0
+noisereduce==3.0.3
+demucs==4.1.0
+pydub==0.25.1
+edge-tts==7.3.1
+# Recortar fondo de imágenes
+rembg==2.0.87
+onnxruntime==1.32.0
+# Edición automática
+auto-editor==29.3.1
+scenedetect==0.7.3
+pysubs2==1.8.1
+# Básicos
+numpy==2.4.6
+scipy==1.17.1
+pillow==13.0.0

@@ -1,0 +1,30 @@
+{
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+12%",
+  "idioma": "es",
+  "pausa_max": 0.3,
+  "lineas": [
+    {"id": "l01", "texto": "Si tu negocio no crece, aunque trabajes más horas…"},
+    {"id": "l02", "texto": "no es tu culpa. Es física.", "rate": "+4%"},
+    {"id": "l03", "texto": "Se llama la Teoría de las Restricciones."},
+    {"id": "l04", "texto": "La creó Eliyahu Goldratt en mil novecientos ochenta y cuatro, en un libro llamado La Meta."},
+    {"id": "l05", "texto": "La idea es simple: todo negocio es una cadena."},
+    {"id": "l06", "texto": "Y una cadena es tan fuerte como su eslabón más débil."},
+    {"id": "l07", "texto": "Mira. Marketing te trae cien clientes a la semana."},
+    {"id": "l08", "texto": "Ventas puede atender sesenta. Producción entrega cuarenta."},
+    {"id": "l09", "texto": "Pero cotizar… solo lo sabes hacer tú. Y cotizas quince.", "rate": "+6%"},
+    {"id": "l10", "texto": "¿Cuánto vende tu negocio? Quince.", "rate": "+6%"},
+    {"id": "l11", "texto": "No cien. No cuarenta. Quince.", "rate": "+2%"},
+    {"id": "l12", "texto": "Y aquí está la trampa. Metes más dinero en anuncios… quince."},
+    {"id": "l13", "texto": "Contratas más gente… quince."},
+    {"id": "l14", "texto": "Una hora ganada fuera del cuello de botella es un espejismo."},
+    {"id": "l15", "texto": "Goldratt lo resolvía en cinco pasos."},
+    {"id": "l16", "texto": "Uno: identifica la restricción."},
+    {"id": "l17", "texto": "Dos: exprímela. Que no pierda ni un minuto."},
+    {"id": "l18", "texto": "Tres: pon todo lo demás a su ritmo."},
+    {"id": "l19", "texto": "Cuatro: amplíala."},
+    {"id": "l20", "texto": "Y cinco: vuelve a empezar, porque el cuello de botella se va a mover."},
+    {"id": "l21", "texto": "Así que antes de trabajar más, pregúntate: ¿dónde está mi cuello de botella?"},
+    {"id": "l22", "texto": "Guárdalo. Lo vas a necesitar.", "rate": "+6%"}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "nombre": "tutorial_pantalla",
+ "para": "tutorial o demo desde grabación de pantalla con cámara",
+ "formato": "pantalla_y_cara (9:16) u horizontal (16:9)",
+ "densidad": "un apoyo por paso",
+ "beats": [
+  {
+   "momento": "gancho",
+   "efectos": [
+    "Rotulo:titular"
+   ],
+   "sonido": "whoosh_corto"
+  },
+  {
+   "momento": "paso",
+   "efectos": [
+    "BarraPasos",
+    "Foco:recuadro",
+    "Atajo",
+    "Cursor"
+   ],
+   "sonido": "clic_mouse / tecla"
+  },
+  {
+   "momento": "resultado",
+   "efectos": [
+    "TiempoAhorrado",
+    "AManoVsIA"
+   ],
+   "sonido": "exito"
+  },
+  {
+   "momento": "cta",
+   "efectos": [
+    "Rotulo:pastilla"
+   ],
+   "sonido": "pop_ui"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+# --- Lo que se instala o se descarga (no va a GitHub) ---
+.venv/
+node_modules/
+herramientas/modelos/
+__pycache__/
+*.pyc
+.DS_Store
+
+# --- Videos y trabajo de cada quien ---
+00_ENTRADA/
+10_TRABAJO/
+20_ENTREGA/
+SALIDA*/
+out/
+build/
+*.parcial
+
+# --- Demos personales del arsenal (los crea herramientas/preparar_demo.py con TU video) ---
+motion/remotion/public/arsenal/*
+!motion/remotion/public/arsenal/musica_demo.wav
+motion/remotion/public/piezas/
+motion/hyperframes/.hyperframes/
+motion/hyperframes/renders/
+
+# --- Videos de referencia de terceros (solo se comparten las fichas) ---
+inspiracion/videos/
+inspiracion/*.mp4
+
+# --- Muestras con la cara de quien lo usa ---
+FABRICA/luts/muestra_looks.png
+ARSENAL/indices/
+
+# --- Secretos: NUNCA ---
+.env
+.env.*
+*.key
+**/credentials*.json
+.claude/settings.local.json

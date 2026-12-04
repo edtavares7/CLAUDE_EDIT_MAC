@@ -1,0 +1,1061 @@
+{
+ "total": 69.01,
+ "lineas": [
+  {
+   "id": "l01",
+   "texto": "Si tu negocio no crece, aunque trabajes más horas…",
+   "ini": 0.35,
+   "fin": 2.996,
+   "words": [
+    {
+     "word": "Si",
+     "start": 0.35,
+     "end": 0.51
+    },
+    {
+     "word": "tu",
+     "start": 0.51,
+     "end": 0.63
+    },
+    {
+     "word": "negocio",
+     "start": 0.63,
+     "end": 1.01
+    },
+    {
+     "word": "no",
+     "start": 1.01,
+     "end": 1.15
+    },
+    {
+     "word": "crece,",
+     "start": 1.15,
+     "end": 1.51
+    },
+    {
+     "word": "aunque",
+     "start": 1.63,
+     "end": 1.93
+    },
+    {
+     "word": "trabajes",
+     "start": 1.93,
+     "end": 2.41
+    },
+    {
+     "word": "más",
+     "start": 2.41,
+     "end": 2.61
+    },
+    {
+     "word": "horas.",
+     "start": 2.61,
+     "end": 2.85
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "texto": "no es tu culpa. Es física.",
+   "ini": 3.146,
+   "fin": 5.282,
+   "words": [
+    {
+     "word": "No",
+     "start": 3.146,
+     "end": 3.346
+    },
+    {
+     "word": "es",
+     "start": 3.346,
+     "end": 3.566
+    },
+    {
+     "word": "tu",
+     "start": 3.566,
+     "end": 3.646
+    },
+    {
+     "word": "culpa.",
+     "start": 3.646,
+     "end": 3.946
+    },
+    {
+     "word": "Es",
+     "start": 4.326,
+     "end": 4.786
+    },
+    {
+     "word": "física.",
+     "start": 4.786,
+     "end": 5.026
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "texto": "Se llama la Teoría de las Restricciones.",
+   "ini": 5.832,
+   "fin": 7.793,
+   "words": [
+    {
+     "word": "Se",
+     "start": 5.832,
+     "end": 6.012
+    },
+    {
+     "word": "llama",
+     "start": 6.012,
+     "end": 6.232
+    },
+    {
+     "word": "la",
+     "start": 6.232,
+     "end": 6.372
+    },
+    {
+     "word": "teoría",
+     "start": 6.372,
+     "end": 6.732
+    },
+    {
+     "word": "de",
+     "start": 6.732,
+     "end": 6.852
+    },
+    {
+     "word": "las",
+     "start": 6.852,
+     "end": 7.052
+    },
+    {
+     "word": "restricciones.",
+     "start": 7.052,
+     "end": 7.652
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "texto": "La creó Eliyahu Goldratt en mil novecientos ochenta y cuatro, en un libro llamado La Meta.",
+   "ini": 8.013,
+   "fin": 12.292,
+   "words": [
+    {
+     "word": "La",
+     "start": 8.013,
+     "end": 8.153
+    },
+    {
+     "word": "creó",
+     "start": 8.153,
+     "end": 8.413
+    },
+    {
+     "word": "Eliyahu",
+     "start": 8.413,
+     "end": 8.753
+    },
+    {
+     "word": "Goldratt",
+     "start": 8.753,
+     "end": 9.173
+    },
+    {
+     "word": "en",
+     "start": 9.173,
+     "end": 9.353
+    },
+    {
+     "word": "1984,",
+     "start": 9.353,
+     "end": 10.173
+    },
+    {
+     "word": "en",
+     "start": 10.853,
+     "end": 11.113
+    },
+    {
+     "word": "un",
+     "start": 11.113,
+     "end": 11.233
+    },
+    {
+     "word": "libro",
+     "start": 11.233,
+     "end": 11.493
+    },
+    {
+     "word": "llamado",
+     "start": 11.493,
+     "end": 11.813
+    },
+    {
+     "word": "La",
+     "start": 11.813,
+     "end": 11.973
+    },
+    {
+     "word": "Meta.",
+     "start": 11.973,
+     "end": 12.253
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "texto": "La idea es simple: todo negocio es una cadena.",
+   "ini": 12.592,
+   "fin": 14.993,
+   "words": [
+    {
+     "word": "La",
+     "start": 12.592,
+     "end": 12.712
+    },
+    {
+     "word": "idea",
+     "start": 12.712,
+     "end": 12.932
+    },
+    {
+     "word": "es",
+     "start": 12.932,
+     "end": 13.132
+    },
+    {
+     "word": "simple,",
+     "start": 13.132,
+     "end": 13.412
+    },
+    {
+     "word": "todo",
+     "start": 13.732,
+     "end": 13.912
+    },
+    {
+     "word": "negocio",
+     "start": 13.912,
+     "end": 14.292
+    },
+    {
+     "word": "es",
+     "start": 14.292,
+     "end": 14.452
+    },
+    {
+     "word": "una",
+     "start": 14.452,
+     "end": 14.612
+    },
+    {
+     "word": "cadena.",
+     "start": 14.612,
+     "end": 14.972
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "texto": "Y una cadena es tan fuerte como su eslabón más débil.",
+   "ini": 15.213,
+   "fin": 17.665,
+   "words": [
+    {
+     "word": "Y",
+     "start": 15.213,
+     "end": 15.313
+    },
+    {
+     "word": "una",
+     "start": 15.313,
+     "end": 15.473
+    },
+    {
+     "word": "cadena",
+     "start": 15.473,
+     "end": 15.793
+    },
+    {
+     "word": "es",
+     "start": 15.793,
+     "end": 15.993
+    },
+    {
+     "word": "tan",
+     "start": 15.993,
+     "end": 16.093
+    },
+    {
+     "word": "fuerte",
+     "start": 16.093,
+     "end": 16.373
+    },
+    {
+     "word": "como",
+     "start": 16.373,
+     "end": 16.633
+    },
+    {
+     "word": "su",
+     "start": 16.633,
+     "end": 16.793
+    },
+    {
+     "word": "eslabón",
+     "start": 16.793,
+     "end": 17.153
+    },
+    {
+     "word": "más",
+     "start": 17.153,
+     "end": 17.353
+    },
+    {
+     "word": "débil.",
+     "start": 17.353,
+     "end": 17.633
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "texto": "Mira. Marketing te trae cien clientes a la semana.",
+   "ini": 18.115,
+   "fin": 21.259,
+   "words": [
+    {
+     "word": "Mira,",
+     "start": 18.115,
+     "end": 18.415
+    },
+    {
+     "word": "marketing",
+     "start": 18.995,
+     "end": 19.495
+    },
+    {
+     "word": "te",
+     "start": 19.495,
+     "end": 19.715
+    },
+    {
+     "word": "trae",
+     "start": 19.715,
+     "end": 20.015
+    },
+    {
+     "word": "100",
+     "start": 20.015,
+     "end": 20.295
+    },
+    {
+     "word": "clientes",
+     "start": 20.295,
+     "end": 20.695
+    },
+    {
+     "word": "a",
+     "start": 20.695,
+     "end": 20.795
+    },
+    {
+     "word": "la",
+     "start": 20.795,
+     "end": 20.875
+    },
+    {
+     "word": "semana.",
+     "start": 20.875,
+     "end": 21.135
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "texto": "Ventas puede atender sesenta. Producción entrega cuarenta.",
+   "ini": 21.479,
+   "fin": 24.898,
+   "words": [
+    {
+     "word": "Ventas",
+     "start": 21.479,
+     "end": 21.879
+    },
+    {
+     "word": "puede",
+     "start": 21.879,
+     "end": 22.099
+    },
+    {
+     "word": "atender",
+     "start": 22.099,
+     "end": 22.459
+    },
+    {
+     "word": "60.",
+     "start": 22.459,
+     "end": 22.899
+    },
+    {
+     "word": "Producción",
+     "start": 23.299,
+     "end": 24.019
+    },
+    {
+     "word": "entrega",
+     "start": 24.019,
+     "end": 24.439
+    },
+    {
+     "word": "40.",
+     "start": 24.439,
+     "end": 24.719
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "texto": "Pero cotizar… solo lo sabes hacer tú. Y cotizas quince.",
+   "ini": 25.118,
+   "fin": 28.822,
+   "words": [
+    {
+     "word": "pero",
+     "start": 25.118,
+     "end": 25.238
+    },
+    {
+     "word": "cotizar,",
+     "start": 25.238,
+     "end": 25.738
+    },
+    {
+     "word": "solo",
+     "start": 25.898,
+     "end": 26.238
+    },
+    {
+     "word": "lo",
+     "start": 26.238,
+     "end": 26.418
+    },
+    {
+     "word": "sabes",
+     "start": 26.418,
+     "end": 26.718
+    },
+    {
+     "word": "hacer",
+     "start": 26.718,
+     "end": 27.038
+    },
+    {
+     "word": "tú.",
+     "start": 27.038,
+     "end": 27.238
+    },
+    {
+     "word": "Y",
+     "start": 27.538,
+     "end": 27.978
+    },
+    {
+     "word": "cotizas",
+     "start": 27.978,
+     "end": 28.458
+    },
+    {
+     "word": "15.",
+     "start": 28.458,
+     "end": 28.658
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "texto": "¿Cuánto vende tu negocio? Quince.",
+   "ini": 29.272,
+   "fin": 31.339,
+   "words": [
+    {
+     "word": "¿Cuánto",
+     "start": 29.272,
+     "end": 29.572
+    },
+    {
+     "word": "vende",
+     "start": 29.572,
+     "end": 29.772
+    },
+    {
+     "word": "tu",
+     "start": 29.772,
+     "end": 29.932
+    },
+    {
+     "word": "negocio?",
+     "start": 29.932,
+     "end": 30.352
+    },
+    {
+     "word": "15.",
+     "start": 30.652,
+     "end": 31.152
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "texto": "No cien. No cuarenta. Quince.",
+   "ini": 31.639,
+   "fin": 34.423,
+   "words": [
+    {
+     "word": "No",
+     "start": 31.639,
+     "end": 31.799
+    },
+    {
+     "word": "100.",
+     "start": 31.799,
+     "end": 32.099
+    },
+    {
+     "word": "No",
+     "start": 32.419,
+     "end": 32.899
+    },
+    {
+     "word": "40.",
+     "start": 32.899,
+     "end": 33.339
+    },
+    {
+     "word": "15.",
+     "start": 33.719,
+     "end": 34.139
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "texto": "Y aquí está la trampa. Metes más dinero en anuncios… quince.",
+   "ini": 34.973,
+   "fin": 38.812,
+   "words": [
+    {
+     "word": "Y",
+     "start": 34.973,
+     "end": 35.093
+    },
+    {
+     "word": "aquí",
+     "start": 35.093,
+     "end": 35.333
+    },
+    {
+     "word": "está",
+     "start": 35.333,
+     "end": 35.553
+    },
+    {
+     "word": "la",
+     "start": 35.553,
+     "end": 35.713
+    },
+    {
+     "word": "trampa.",
+     "start": 35.713,
+     "end": 36.053
+    },
+    {
+     "word": "Metes",
+     "start": 36.593,
+     "end": 37.053
+    },
+    {
+     "word": "más",
+     "start": 37.053,
+     "end": 37.253
+    },
+    {
+     "word": "dinero",
+     "start": 37.253,
+     "end": 37.513
+    },
+    {
+     "word": "en",
+     "start": 37.513,
+     "end": 37.693
+    },
+    {
+     "word": "anuncios,",
+     "start": 37.693,
+     "end": 38.193
+    },
+    {
+     "word": "15.",
+     "start": 38.393,
+     "end": 38.633
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "texto": "Contratas más gente… quince.",
+   "ini": 39.062,
+   "fin": 40.73,
+   "words": [
+    {
+     "word": "Contratas",
+     "start": 39.062,
+     "end": 39.542
+    },
+    {
+     "word": "más",
+     "start": 39.542,
+     "end": 39.762
+    },
+    {
+     "word": "gente,",
+     "start": 39.762,
+     "end": 40.062
+    },
+    {
+     "word": "15.",
+     "start": 40.302,
+     "end": 40.582
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "texto": "Una hora ganada fuera del cuello de botella es un espejismo.",
+   "ini": 41.03,
+   "fin": 43.787,
+   "words": [
+    {
+     "word": "Una",
+     "start": 41.03,
+     "end": 41.21
+    },
+    {
+     "word": "hora",
+     "start": 41.21,
+     "end": 41.41
+    },
+    {
+     "word": "ganada",
+     "start": 41.41,
+     "end": 41.73
+    },
+    {
+     "word": "fuera",
+     "start": 41.73,
+     "end": 41.97
+    },
+    {
+     "word": "del",
+     "start": 41.97,
+     "end": 42.15
+    },
+    {
+     "word": "cuello",
+     "start": 42.15,
+     "end": 42.43
+    },
+    {
+     "word": "de",
+     "start": 42.43,
+     "end": 42.53
+    },
+    {
+     "word": "botella",
+     "start": 42.53,
+     "end": 42.89
+    },
+    {
+     "word": "es",
+     "start": 42.89,
+     "end": 43.11
+    },
+    {
+     "word": "un",
+     "start": 43.11,
+     "end": 43.23
+    },
+    {
+     "word": "espejismo.",
+     "start": 43.23,
+     "end": 43.75
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "texto": "Goldratt lo resolvía en cinco pasos.",
+   "ini": 44.387,
+   "fin": 46.284,
+   "words": [
+    {
+     "word": "Voltrat",
+     "start": 44.387,
+     "end": 44.787
+    },
+    {
+     "word": "lo",
+     "start": 44.787,
+     "end": 44.967
+    },
+    {
+     "word": "resolvía",
+     "start": 44.967,
+     "end": 45.427
+    },
+    {
+     "word": "en",
+     "start": 45.427,
+     "end": 45.567
+    },
+    {
+     "word": "cinco",
+     "start": 45.567,
+     "end": 45.827
+    },
+    {
+     "word": "pasos.",
+     "start": 45.827,
+     "end": 46.247
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "texto": "Uno: identifica la restricción.",
+   "ini": 46.584,
+   "fin": 48.452,
+   "words": [
+    {
+     "word": "1.",
+     "start": 46.584,
+     "end": 46.824
+    },
+    {
+     "word": "Identifica",
+     "start": 47.204,
+     "end": 47.704
+    },
+    {
+     "word": "la",
+     "start": 47.704,
+     "end": 47.864
+    },
+    {
+     "word": "restricción.",
+     "start": 47.864,
+     "end": 48.424
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "texto": "Dos: exprímela. Que no pierda ni un minuto.",
+   "ini": 48.672,
+   "fin": 51.789,
+   "words": [
+    {
+     "word": "Dos,",
+     "start": 48.672,
+     "end": 48.972
+    },
+    {
+     "word": "exprimela.",
+     "start": 49.372,
+     "end": 49.872
+    },
+    {
+     "word": "Que",
+     "start": 50.192,
+     "end": 50.592
+    },
+    {
+     "word": "no",
+     "start": 50.592,
+     "end": 50.752
+    },
+    {
+     "word": "pierda",
+     "start": 50.752,
+     "end": 51.112
+    },
+    {
+     "word": "ni",
+     "start": 51.112,
+     "end": 51.272
+    },
+    {
+     "word": "un",
+     "start": 51.272,
+     "end": 51.412
+    },
+    {
+     "word": "minuto.",
+     "start": 51.412,
+     "end": 51.752
+    }
+   ]
+  },
+  {
+   "id": "l18",
+   "texto": "Tres: pon todo lo demás a su ritmo.",
+   "ini": 52.009,
+   "fin": 53.992,
+   "words": [
+    {
+     "word": "3.",
+     "start": 52.009,
+     "end": 52.189
+    },
+    {
+     "word": "Pon",
+     "start": 52.529,
+     "end": 52.789
+    },
+    {
+     "word": "todo",
+     "start": 52.789,
+     "end": 53.009
+    },
+    {
+     "word": "lo",
+     "start": 53.009,
+     "end": 53.149
+    },
+    {
+     "word": "demás",
+     "start": 53.149,
+     "end": 53.389
+    },
+    {
+     "word": "a",
+     "start": 53.389,
+     "end": 53.569
+    },
+    {
+     "word": "su",
+     "start": 53.569,
+     "end": 53.689
+    },
+    {
+     "word": "ritmo.",
+     "start": 53.689,
+     "end": 53.969
+    }
+   ]
+  },
+  {
+   "id": "l19",
+   "texto": "Cuatro: amplíala.",
+   "ini": 54.212,
+   "fin": 55.337,
+   "words": [
+    {
+     "word": "4.",
+     "start": 54.212,
+     "end": 54.492
+    },
+    {
+     "word": "Amplíala.",
+     "start": 54.772,
+     "end": 55.272
+    }
+   ]
+  },
+  {
+   "id": "l20",
+   "texto": "Y cinco: vuelve a empezar, porque el cuello de botella se va a mover.",
+   "ini": 55.557,
+   "fin": 59.05,
+   "words": [
+    {
+     "word": "Y",
+     "start": 55.557,
+     "end": 55.697
+    },
+    {
+     "word": "cinco,",
+     "start": 55.697,
+     "end": 55.997
+    },
+    {
+     "word": "vuelve",
+     "start": 56.197,
+     "end": 56.577
+    },
+    {
+     "word": "a",
+     "start": 56.577,
+     "end": 56.657
+    },
+    {
+     "word": "empezar,",
+     "start": 56.657,
+     "end": 56.957
+    },
+    {
+     "word": "porque",
+     "start": 57.157,
+     "end": 57.477
+    },
+    {
+     "word": "el",
+     "start": 57.477,
+     "end": 57.657
+    },
+    {
+     "word": "cuello",
+     "start": 57.657,
+     "end": 57.897
+    },
+    {
+     "word": "de",
+     "start": 57.897,
+     "end": 57.977
+    },
+    {
+     "word": "botella",
+     "start": 57.977,
+     "end": 58.357
+    },
+    {
+     "word": "se",
+     "start": 58.357,
+     "end": 58.537
+    },
+    {
+     "word": "va",
+     "start": 58.537,
+     "end": 58.677
+    },
+    {
+     "word": "a",
+     "start": 58.677,
+     "end": 58.777
+    },
+    {
+     "word": "mover.",
+     "start": 58.777,
+     "end": 58.937
+    }
+   ]
+  },
+  {
+   "id": "l21",
+   "texto": "Así que antes de trabajar más, pregúntate: ¿dónde está mi cuello de botella?",
+   "ini": 59.5,
+   "fin": 63.352,
+   "words": [
+    {
+     "word": "Así",
+     "start": 59.5,
+     "end": 59.7
+    },
+    {
+     "word": "que",
+     "start": 59.7,
+     "end": 59.88
+    },
+    {
+     "word": "antes",
+     "start": 59.88,
+     "end": 60.06
+    },
+    {
+     "word": "de",
+     "start": 60.06,
+     "end": 60.22
+    },
+    {
+     "word": "trabajar",
+     "start": 60.22,
+     "end": 60.54
+    },
+    {
+     "word": "más,",
+     "start": 60.54,
+     "end": 60.9
+    },
+    {
+     "word": "pregúntate,",
+     "start": 61.22,
+     "end": 61.74
+    },
+    {
+     "word": "¿dónde",
+     "start": 61.86,
+     "end": 62.22
+    },
+    {
+     "word": "está",
+     "start": 62.22,
+     "end": 62.38
+    },
+    {
+     "word": "mi",
+     "start": 62.38,
+     "end": 62.54
+    },
+    {
+     "word": "cuello",
+     "start": 62.54,
+     "end": 62.82
+    },
+    {
+     "word": "de",
+     "start": 62.82,
+     "end": 62.92
+    },
+    {
+     "word": "botella?",
+     "start": 62.92,
+     "end": 63.26
+    }
+   ]
+  },
+  {
+   "id": "l22",
+   "texto": "Guárdalo. Lo vas a necesitar.",
+   "ini": 63.852,
+   "fin": 65.994,
+   "words": [
+    {
+     "word": "Guárdalo.",
+     "start": 63.852,
+     "end": 64.352
+    },
+    {
+     "word": "Lo",
+     "start": 64.652,
+     "end": 65.072
+    },
+    {
+     "word": "vas",
+     "start": 65.072,
+     "end": 65.312
+    },
+    {
+     "word": "a",
+     "start": 65.312,
+     "end": 65.432
+    },
+    {
+     "word": "necesitar.",
+     "start": 65.432,
+     "end": 65.912
+    }
+   ]
+  }
+ ]
+}

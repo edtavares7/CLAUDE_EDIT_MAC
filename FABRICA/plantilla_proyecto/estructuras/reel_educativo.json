@@ -1,0 +1,55 @@
+{
+ "nombre": "reel_educativo",
+ "para": "reel 20–60 s con un consejo o lista",
+ "formato": "vertical o mitad",
+ "densidad": "un cambio visual cada 2–3 s",
+ "beats": [
+  {
+   "momento": "gancho",
+   "cuando": "0–3 s",
+   "efectos": [
+    "TextoDetras:bloque",
+    "Rotulo:pastilla",
+    "Sandwich:numero"
+   ],
+   "sonido": "whoosh_corto + golpe_seco"
+  },
+  {
+   "momento": "promesa",
+   "cuando": "3–6 s",
+   "efectos": [
+    "LetrasVidrio:pastilla",
+    "Rotulo:titular"
+   ],
+   "sonido": "pop_ui"
+  },
+  {
+   "momento": "desarrollo",
+   "cuando": "por idea",
+   "efectos": [
+    "ListaContador",
+    "Garabato:circulo",
+    "Checklist",
+    "AppChat"
+   ],
+   "sonido": "tic / teclado"
+  },
+  {
+   "momento": "remate",
+   "cuando": "últimos 5 s",
+   "efectos": [
+    "FocoConfesion",
+    "ContornoNeon:neon"
+   ],
+   "sonido": "subdrop / brillo"
+  },
+  {
+   "momento": "cta",
+   "cuando": "final",
+   "efectos": [
+    "Rotulo:pastilla"
+   ],
+   "sonido": "pop_ui"
+  }
+ ]
+}

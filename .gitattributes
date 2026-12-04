@@ -1,0 +1,7 @@
+# Finales de línea de Mac/Linux en el repositorio (el instalador es bash)
+* text=auto eol=lf
+*.sh text eol=lf
+*.wav binary
+*.ttf binary
+*.png binary
+*.onnx binary

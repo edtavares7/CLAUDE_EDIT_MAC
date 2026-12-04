@@ -1,0 +1,191 @@
+{
+  "nota": "Vocabulario común del arsenal. 'motion' = cómo se mueve algo; 'beats' = en qué momento del video sirve. Si usas una etiqueta nueva en catalogo.json, defínela aquí (el validador avisa).",
+  "familias_motion": {
+    "ENTRADAS (cómo aparece algo)": {
+      "pop": "Aparece creciendo con un pequeño rebote (easing back). Lo más versátil para elementos de UI y textos cortos.",
+      "deslizar": "Entra desde un lado. Útil para tarjetas, reseñas, mensajes.",
+      "caer": "Cae con gravedad (aceleración). Monedas, íconos, billetes, lluvia.",
+      "rebote": "Al caer rebota y se asienta. Da peso físico.",
+      "revelar": "Se descubre con una máscara o recorte (clip). Elegante, para títulos y comparaciones.",
+      "stagger": "Varios elementos entran escalonados, uno tras otro. Da ritmo y orden.",
+      "escribir": "Texto que se teclea letra por letra con cursor. Chats, terminal, prompts.",
+      "escribir_palabras": "Texto que aparece palabra por palabra (al ritmo de la voz).",
+      "streaming": "Respuesta de IA que llega palabra por palabra.",
+      "imprimir": "Sale de una ranura a saltos, como impresora térmica.",
+      "cargar": "Barra de carga + esqueleto gris antes del contenido.",
+      "spinner": "Indicador girando (procesando).",
+      "typing_dots": "Tres puntos 'escribiendo…'."
+    },
+    "TRAZO (cosas que se dibujan)": {
+      "dibujar": "Una línea o forma se traza progresivamente (stroke). Gráficas, flujos, recuadros.",
+      "dibujar_check": "Círculo + palomita que se dibujan (éxito).",
+      "boiling": "Trazo que 'tiembla' cada pocos cuadros como animación a mano (garabato vivo).",
+      "tachar": "Línea que tacha un texto viejo.",
+      "marcatextos": "Resaltador que pasa por detrás de una frase.",
+      "recuadro": "Marco que se dibuja alrededor de una zona."
+    },
+    "NÚMEROS Y DATOS": {
+      "contar": "Un número sube de 0 a su valor con desaceleración.",
+      "odometro": "Cada dígito gira como contador mecánico.",
+      "crecer": "Barras o áreas que crecen hacia arriba.",
+      "llenar": "Barra o progreso que se llena.",
+      "llenar_estrellas": "Estrellas que se rellenan una por una (con parcial).",
+      "embudo": "Etapas que se angostan con su porcentaje.",
+      "comparar": "Dos estados lado a lado o arriba/abajo."
+    },
+    "CÁMARA": {
+      "push_in": "Acercamiento (zoom in) hacia algo importante.",
+      "pull_out": "Alejamiento que revela contexto.",
+      "seguir": "La cámara/cursor sigue una ruta por claves.",
+      "motion_blur": "Desenfoque mientras la cámara se mueve rápido (se siente real).",
+      "lupa": "Círculo que amplía solo una zona.",
+      "sacudida": "Temblor de pantalla tras un golpe (sello, impacto).",
+      "spotlight": "Todo se oscurece menos una zona.",
+      "foco": "Anillo de foco en el campo activo."
+    },
+    "PROFUNDIDAD (2.5D / 3D)": {
+      "oclusion": "Algo queda DETRÁS de la persona recortada (necesita _persona.webm).",
+      "rompe_marco": "La persona sale de los bordes de un marco.",
+      "orbita_3d": "Objetos giran alrededor y pasan delante/detrás.",
+      "parallax": "Capas a distintas velocidades para dar profundidad.",
+      "3d_tilt": "Plano inclinado en perspectiva que se mece.",
+      "pila": "Tarjetas apiladas que rotan al frente.",
+      "despiece": "Capas que se separan en isométrico.",
+      "composicion": "Persona + pantalla en la misma escena (burbuja, dividida).",
+      "sustitucion_fondo": "Se cambia el fondo detrás de la persona."
+    },
+    "AMBIENTE Y LOOPS": {
+      "flotar": "Vaivén suave arriba/abajo (bob).",
+      "loop": "Movimiento continuo que se repite.",
+      "scroll_infinito": "Filas/columnas que corren sin fin (marquee).",
+      "girar": "Rotación continua.",
+      "brillo": "Resplandor que pulsa (glow).",
+      "pulso": "Punto de luz que viaja por una línea.",
+      "onda": "Onda expansiva en un clic.",
+      "onda_voz": "Barras de nota de voz que se reproducen."
+    },
+    "INTERACCIÓN": {
+      "presionar": "Botón/tecla que se hunde al presionar.",
+      "mover": "Objeto que se toma y se lleva a otro lugar (drag).",
+      "levantar": "Al moverse se levanta (sombra y escala).",
+      "colapsar": "Algo se encoge y desaparece del flujo."
+    },
+    "TRANSICIONES Y ESTILO": {
+      "destello": "Flash blanco para cambiar de escena.",
+      "flash": "Destello de color breve sobre un elemento nuevo.",
+      "corte": "Cambio seco de escena.",
+      "glitch": "Fallas digitales (desplazamientos, color).",
+      "eco": "Copias con retraso que dejan estela.",
+      "clones": "Varias copias de la persona.",
+      "ruleta": "Lista que gira verticalmente.",
+      "stop_motion": "Movimiento a saltos tipo cuadro por cuadro.",
+      "sello": "Sello que cae de golpe con tinta.",
+      "confeti": "Partículas de celebración con física.",
+      "textura_papel": "Look de papel/recorte.",
+      "textura_holograma": "Look de holograma con líneas de escaneo."
+    },
+    "FIRMA (silueta y seguimiento)": {
+      "mascara_silueta": "Algo se dibuja SOLO dentro de tu silueta (canvas con el recorte como máscara).",
+      "escaner": "Franja que recorre el cuerpo revelando otra capa.",
+      "ascii": "La imagen se convierte en caracteres o puntos según su brillo.",
+      "miniatura": "La persona reducida y colocada sobre otro contenido.",
+      "salir_del_marco": "La persona sale de un dispositivo y crece a tamaño completo.",
+      "congelar": "Se detiene la imagen (freeze) para anotar encima.",
+      "seguimiento": "El elemento se pega a la cara o a la mano con MediaPipe (seguir.py)."
+    }
+  },
+  "beats": {
+    "GANCHO (0–3 s)": [
+      "gancho",
+      "presentacion",
+      "titulo"
+    ],
+    "CONTEXTO / DOLOR": [
+      "contexto",
+      "dolor",
+      "dolor_vs_solucion",
+      "futuro",
+      "ia",
+      "deseo"
+    ],
+    "EXPLICAR": [
+      "explicar",
+      "explicar_concepto",
+      "explicar_sistema",
+      "como_funciona",
+      "sistema",
+      "enumerar",
+      "lista",
+      "desarrollo",
+      "beneficios",
+      "beneficio",
+      "requisitos",
+      "historia",
+      "paso_a_paso"
+    ],
+    "DEMO / TUTORIAL": [
+      "demo",
+      "demo_landing",
+      "tutorial",
+      "prompt",
+      "correccion",
+      "producto",
+      "redes",
+      "vsl",
+      "detalle"
+    ],
+    "ÉNFASIS": [
+      "enfasis",
+      "dato",
+      "palabra_clave",
+      "titulo_de_seccion",
+      "energia",
+      "confesion",
+      "humor"
+    ],
+    "PRUEBA": [
+      "prueba",
+      "prueba_social",
+      "resultado",
+      "portafolio",
+      "abundancia",
+      "objecion",
+      "diagnostico",
+      "orden"
+    ],
+    "OFERTA": [
+      "oferta",
+      "roi",
+      "garantia",
+      "resumen"
+    ],
+    "CTA": [
+      "cta"
+    ],
+    "TRANSICIÓN / GIRO": [
+      "transicion",
+      "giro",
+      "revelacion",
+      "escena_ia",
+      "cambio_de_tema"
+    ],
+    "CIERRE": [
+      "remate",
+      "cierre"
+    ],
+    "TODO EL VIDEO": [
+      "todo_el_video",
+      "retencion"
+    ]
+  },
+  "necesita": {
+    "persona_webm": "Recortar a la persona del MISMO corte: herramientas/recortar.py corte.mp4 → corte_persona.webm (≈3 min por 45 s).",
+    "clips": "Lista de clips cortos (b-roll, muestras) en public/<proyecto>/.",
+    "toma": "La toma de la persona (corte.mp4).",
+    "datos_reales": "Números, nombres o reseñas VERDADEROS (con permiso) en videos publicados. Los demos usan datos inventados.",
+    "grabacion_pantalla (opcional)": "Grabación de pantalla 1920×1080 (Win+Shift+R u OBS). Sin ella se usa una pantalla simulada.",
+    "persona_webm (delante)": "Solo para la variante delante: recorte de la persona.",
+    "datos_reales o 'ejemplo'": "Datos reales o marcar en pantalla 'ejemplo con números de muestra'.",
+    "track": "Seguimiento de cara y manos del MISMO tramo: herramientas/seguir.py (MediaPipe). nivel2.py lo hace solo."
+  }
+}

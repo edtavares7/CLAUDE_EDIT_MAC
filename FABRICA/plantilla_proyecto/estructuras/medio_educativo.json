@@ -1,0 +1,56 @@
+{
+ "nombre": "medio_educativo",
+ "para": "medio 90–240 s, explicación con apoyos",
+ "formato": "mitad (9:16) u horizontal (16:9)",
+ "densidad": "un cambio cada 4–6 s",
+ "beats": [
+  {
+   "momento": "gancho",
+   "cuando": "0–5 s",
+   "efectos": [
+    "TextoDetras:revista",
+    "Rotulo:titular"
+   ],
+   "sonido": "whoosh_corto + golpe_suave"
+  },
+  {
+   "momento": "contexto",
+   "cuando": "5–20 s",
+   "efectos": [
+    "Pensamientos:burbujas",
+    "MuroTitulares:comentarios"
+   ],
+   "sonido": "burbuja"
+  },
+  {
+   "momento": "explicar",
+   "cuando": "por bloque",
+   "efectos": [
+    "Flujo:linea",
+    "Checklist",
+    "AppHoja",
+    "Presentacion3D:pila"
+   ],
+   "sonido": "subida_ui / swipe"
+  },
+  {
+   "momento": "prueba",
+   "cuando": "donde haya datos reales",
+   "efectos": [
+    "Comparar:columnas",
+    "Testimonio:chat",
+    "Ventas:tablero"
+   ],
+   "sonido": "contador / marcador"
+  },
+  {
+   "momento": "cierre",
+   "cuando": "final",
+   "efectos": [
+    "Rotulo:pastilla",
+    "Sello:insignia"
+   ],
+   "sonido": "exito"
+  }
+ ]
+}

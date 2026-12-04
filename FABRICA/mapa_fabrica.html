@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa de la fábrica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: una persona que no es técnica entiende su propia fábrica de 0 a 100
+   IDEA la caja de un medicamento / etiqueta de producto: bloques rectangulares, instrucciones claras, todo en orden
+   PICTURE una línea de producción con 8 estaciones por donde viaja un video (ficha) y se vuelve publicación; al tocar una estación se explica
+   COLOUR blanco, verde esmeralda #00a86b como bloque principal, rosa pálido #ffd6e0 de apoyo, negro; de noche fondo #04140d
+   TYPE Schibsted Grotesk 800 títulos + Schibsted Grotesk texto
+   LAYOUT laptop: título arriba a todo el ancho, la línea debajo a todo el ancho con el detalle al lado; teléfono: título, línea vertical, detalle */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0f0d,#eafff4);--soft:light-dark(#4b5a52,#a9c9b8);--em:#00a86b;--em2:light-dark(#e6f7ef,#0b2a1d);--pk:light-dark(#ffd6e0,#3a1a24);--pkink:light-dark(#5a1d2e,#ffd6e0);--line:light-dark(#0b0f0d1f,#eafff422);--card:light-dark(#ffffff,#082319)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;letter-spacing:-.02em;margin:0 0 8px;font-weight:800;text-wrap:balance}
+h3{font-size:18px;margin:0 0 4px;font-weight:800}
+p{margin:0 0 10px;max-width:68ch}
+.lead{font-size:18px;color:var(--soft);max-width:60ch}
+.hero{background:var(--em);color:#fff}
+.hero .lead{color:#e9fff5}
+.says{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.says span{background:#fff;color:#0b0f0d;border-radius:999px;padding:8px 16px;font-weight:700}
+/* línea de producción */
+.lineabox{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px;align-items:start}
+.linea{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:n;position:relative}
+.st{position:relative;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px 14px 12px;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:118px}
+.st:hover{border-color:var(--em)}
+.st:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+.st[aria-pressed=true]{background:var(--em);border-color:var(--em);color:#fff}
+.st[aria-pressed=true] small{color:#e9fff5}
+.st b{display:block;font-size:17px;line-height:1.2}
+.st small{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+.st i{position:absolute;right:12px;top:10px;font-style:normal;font-weight:800;font-size:13px;opacity:.6}
+.ficha{position:absolute;width:18px;height:18px;border-radius:50%;background:#ff4f7b;box-shadow:0 0 0 5px #ff4f7b33;top:-9px;left:0;animation:viaje 9s linear infinite;pointer-events:none}
+@keyframes viaje{0%{left:2%}100%{left:96%}}
+.detalle{position:sticky;top:16px;background:var(--pk);color:var(--pkink);border-radius:18px;padding:20px}
+.detalle h3{font-size:22px}
+.detalle .que{font-size:15px}
+.detalle code{display:block;background:#0b0f0d;color:#b6ffd9;border-radius:10px;padding:10px 12px;font-size:13px;margin-top:10px;overflow-wrap:anywhere}
+.loop{margin-top:14px;font-size:14px;color:var(--soft)}
+/* tres cajas */
+.cajas{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.fig{position:relative}
+.fig svg{width:100%;height:auto;display:block}
+.trio{display:grid;gap:12px}
+.trio div{border-radius:14px;padding:14px 16px}
+.t1{background:var(--em2)}
+.t2{background:var(--pk);color:var(--pkink)}
+.t3{border:2px solid var(--line)}
+.trio ul{margin:6px 0 0;padding-left:18px}
+.trio li{margin:2px 0}
+/* formatos */
+.formatos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.fmt{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px}
+.fmt svg{width:100%;height:150px;display:block;margin-bottom:8px}
+/* niveles */
+.niveles{display:grid;gap:8px}
+.niv{display:grid;grid-template-columns:3.2em minmax(0,12em) minmax(0,1fr);gap:14px;align-items:center;padding:10px 14px;border-radius:12px;background:var(--em2)}
+.niv b.n{font-size:28px;font-weight:800;color:var(--em)}
+.niv:nth-child(n+4){background:var(--pk);color:var(--pkink)}
+.niv:nth-child(n+4) b.n{color:var(--pkink)}
+/* arsenal */
+.ars{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.barra{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3em;gap:10px;align-items:center;margin:8px 0}
+.barra .t{background:var(--em2);border-radius:8px;height:26px;overflow:hidden}
+.barra .t span{display:block;height:100%;background:var(--em);border-radius:8px}
+.barra .v{text-align:right;font-weight:800;white-space:nowrap}
+.big{font-size:clamp(44px,6vw,64px);font-weight:800;line-height:1;color:var(--em)}
+/* aprende */
+.ciclo{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.paso{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px;position:relative}
+.paso b{display:block}
+.paso small{color:var(--soft);font-size:14px}
+/* tabla */
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--soft);font-weight:700}
+td code{font-size:13px;overflow-wrap:anywhere}
+.falta{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:12px}
+.falta div{background:var(--pk);color:var(--pkink);border-radius:12px;padding:12px 14px}
+.nota{font-size:14px;color:var(--soft)}
+@media(max-width:900px){.lineabox,.cajas,.ars{grid-template-columns:minmax(0,1fr)}.detalle{position:static}.formatos{grid-template-columns:repeat(2,minmax(0,1fr))}.ciclo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.linea{grid-template-columns:minmax(0,1fr)}.ficha{display:none}.niv{grid-template-columns:2.4em minmax(0,1fr)}.niv span{grid-column:2}.barra{grid-template-columns:minmax(0,8em) minmax(0,1fr) 2.6em}.formatos{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:12px;color:var(--soft)}}
+@media(prefers-reduced-motion:reduce){.ficha{animation:none;display:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="in">
+    <h1>Tu fábrica de video, de 0 a 100</h1>
+    <p class="lead">Grabas, me dices qué quieres y la fábrica hace el resto. Las máquinas son de todos los proyectos; los colores, las reglas y la memoria son de cada marca. Cada video queda guardado como una receta que se puede volver a hacer.</p>
+    <div class="says"><span>«Edita este video»</span><span>«Sácame clips de este video»</span><span>«Crea un proyecto nuevo»</span></div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="in">
+    <h2>El camino de un video: 8 estaciones</h2>
+    <p class="nota">Toca una estación para ver qué hace, quién la hace y con qué herramienta. La ficha rosa es tu video avanzando.</p>
+    <div class="lineabox" style="margin-top:16px">
+      <div class="linea" id="linea"><div class="ficha" aria-hidden="true"></div></div>
+      <aside class="detalle" id="detalle" aria-live="polite"></aside>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--em2)">
+  <div class="in cajas">
+    <figure class="fig" style="margin:0">
+      <svg viewBox="0 0 520 380" role="img" aria-label="Tres cajas: el estudio contiene a los proyectos y cada proyecto contiene sus piezas">
+        <rect x="6" y="6" width="508" height="368" rx="22" fill="var(--em)"/>
+        <text x="28" y="44" fill="#fff" font-weight="800" font-size="22">ESTUDIO · las máquinas</text>
+        <text x="28" y="68" fill="#e9fff5" font-size="14">herramientas, 131 efectos, 64 sonidos, recetas</text>
+        <rect x="28" y="88" width="226" height="262" rx="16" fill="#ffd6e0"/>
+        <text x="44" y="118" fill="#5a1d2e" font-weight="800" font-size="17">Proyecto A</text>
+        <text x="44" y="138" fill="#5a1d2e" font-size="13">cian sobre negro</text>
+        <rect x="266" y="88" width="226" height="262" rx="16" fill="#ffd6e0"/>
+        <text x="282" y="118" fill="#5a1d2e" font-weight="800" font-size="17">Proyecto B</text>
+        <text x="282" y="138" fill="#5a1d2e" font-size="13">amarillo sobre azul</text>
+        <g fill="#fff" stroke="#5a1d2e22">
+          <rect x="44" y="156" width="194" height="52" rx="10"/><rect x="44" y="218" width="194" height="52" rx="10"/><rect x="44" y="280" width="194" height="52" rx="10"/>
+          <rect x="282" y="156" width="194" height="52" rx="10"/><rect x="282" y="218" width="194" height="52" rx="10"/><rect x="282" y="280" width="194" height="52" rx="10"/>
+        </g>
+        <g fill="#0b0f0d" font-size="14" font-weight="700">
+          <text x="58" y="188">Pieza · AN01</text><text x="58" y="250">Pieza · reel C02</text><text x="58" y="312">Pieza · VSL01</text>
+          <text x="296" y="188">Pieza · anuncio 07</text><text x="296" y="250">Pieza · SQ03</text><text x="296" y="312">Pieza · reel</text>
+        </g>
+      </svg>
+      <figcaption class="nota" style="margin-top:8px">Un estudio, muchos proyectos, muchas piezas. Lo de adentro usa lo de afuera, nunca al revés.</figcaption>
+    </figure>
+    <div>
+      <h2>Tres cajas, una dentro de otra</h2>
+      <div class="trio">
+        <div class="t1"><h3>Estudio = la fábrica con sus máquinas</h3>Sirve a todos y no tiene marca.<ul><li>Cortar, transcribir, subtitular, recortar tu silueta, seguir tu cara y manos.</li><li>131 efectos y 64 sonidos que toman los colores de cada marca.</li><li>Recetas, guía de movimiento y ranking global.</li></ul><p class="nota" style="margin:6px 0 0">Carpeta <code>CLAUDE_EDIT_MAC</code></p></div>
+        <div class="t2"><h3>Proyecto = el uniforme y la libreta de cada marca</h3><ul><li>Colores, letra, subtítulos, cortes y ajustes de la fábrica.</li><li>Guía de estilo: aprobado, en prueba, descartado.</li><li>Qué efecto cuenta cada idea del negocio.</li><li>Lo que ha funcionado (aprendizaje).</li></ul><p style="margin:6px 0 0;font-size:14px">Una carpeta por marca, por ejemplo <code>EMPRESARIOS_IA_VIDEO</code></p></div>
+        <div class="t3"><h3>Pieza = la orden de trabajo de un video</h3>Un archivo (<code>pieza.json</code>) que dice qué va en cada segundo: formato, efectos, textos, sonidos, música. Cambias una línea y se vuelve a hacer.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>Cuatro formatos para cualquier red</h2>
+    <p class="nota">La misma grabación sale en el formato que pidas. Los motion graphics se acomodan solos.</p>
+    <div class="formatos" id="formatos" style="margin-top:14px"></div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--em2)">
+  <div class="in">
+    <h2>Cinco niveles: de lo mínimo a lo increíble</h2>
+    <p class="nota">Cada video puede quedarse en cualquier escalón. Los dos primeros son automáticos.</p>
+    <div class="niveles" id="niveles" style="margin-top:14px"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in ars">
+    <div>
+      <h2>El arsenal: todo lo que se le puede poner a un video</h2>
+      <p><span class="big">131</span> efectos y <b>64 sonidos</b> propios, sin licencias de nadie. Cada uno tiene su video catálogo para verlo y una ficha que dice para qué sirve.</p>
+      <div id="barras"></div>
+    </div>
+    <div>
+      <h2>Cómo aprende</h2>
+      <p>Cada video entregado deja datos. Con ellos el sistema sabe qué efectos, ganchos y formatos funcionan mejor en cada marca.</p>
+      <div class="ciclo" id="ciclo" style="grid-template-columns:minmax(0,1fr)"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--em2)">
+  <div class="in">
+    <h2>Dónde vive cada cosa</h2>
+    <div class="scroll" style="margin-top:12px">
+      <table class="stack">
+        <thead><tr><th>Quieres…</th><th>Lo encuentras en</th><th>Es de</th></tr></thead>
+        <tbody id="tabla"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>Lo que todavía falta</h2>
+    <div class="falta" style="margin-top:12px">
+      <div><b>Biblioteca de escenas</b><br>Subir tomas sueltas y pedir «hazme un anuncio de…».</div>
+      <div><b>Formato 4:5</b><br>Para el feed de Instagram y Facebook.</div>
+      <div><b>Tu silueta en horizontal</b><br>Hoy esos efectos solo van en vertical y mitad.</div>
+      <div><b>B-roll y escenas con IA</b><br>Tomas de apoyo de bancos libres y generadas.</div>
+      <div><b>Tu oído y tus datos</b><br>Que escuches los sonidos y pases métricas para que el ranking aprenda.</div>
+    </div>
+    <p class="nota" style="margin-top:16px">Mapa al 2 de diciembre de 2026. Guía completa en <code>CLAUDE_EDIT_MAC/FABRICA/LEEME.md</code>.</p>
+  </div>
+</section>
+
+<script>
+{
+const est=[
+ {t:"Grabas",s:"tú, con OBS o el celular",d:"Grabas de corrido. Si te equivocas, dices «otra vez» y repites la frase: el sistema quita la mala solo. Si quieres efectos de mano, haz el gesto a propósito.",q:"Tú",c:"El archivo cae en 02 Grabaciones o en 00_ENTRADA"},
+ {t:"Escucha",s:"transcribe palabra por palabra",d:"Saca cada palabra con su segundo exacto. Con eso se corta, se subtitula y se sincronizan los efectos.",q:"Automático",c:"herramientas/transcribir.py"},
+ {t:"Elige momentos",s:"solo si es un video largo",d:"Califica cada tramo: gancho al inicio, energía de tu voz, expresión de tu cara y remate al final. Propone los mejores clips con el porqué; yo los afino y tú apruebas.",q:"Automático + yo",c:"fabrica.py analizar → elegir"},
+ {t:"Corta",s:"mejores tomas y ritmo",d:"Se queda con la última versión de cada frase repetida, quita muletillas, arranques en falso y pausas largas, y pone un acercamiento alterno para que no se note el salto.",q:"Automático",c:"herramientas/editar.py"},
+ {t:"Acomoda",s:"formato y marca",d:"Pone el formato (vertical, mitad, pantalla con cara u horizontal), los colores y los subtítulos de la marca del proyecto.",q:"Automático",c:"nivel2.py preparar"},
+ {t:"Decora",s:"efectos y sonido",d:"Rótulos automáticos (gancho, números, preguntas, CTA). En los mejores clips elijo efectos del arsenal según la receta de la marca: texto detrás de ti, chat con IA, cotización en tu mano…",q:"Automático + yo",c:"pieza.json → efectos"},
+ {t:"Fabrica",s:"render y revisión",d:"Arma el video, deja el audio a −14 LUFS y hace una hoja con fotogramas para revisar. Si algo no gusta, se cambia una línea y se rehace solo ese tramo.",q:"Automático",c:"nivel2.py render · fabrica.py hoja"},
+ {t:"Entrega y aprende",s:"20_ENTREGA + memoria",d:"Copia el final sin sobrescribir y anota qué se usó. Tu opinión y las métricas alimentan el ranking, y la siguiente tanda sale mejor.",q:"Automático + tú",c:"fabrica.py entregar · aprendizaje.py"}];
+const L=document.getElementById('linea'),D=document.getElementById('detalle');
+L.insertAdjacentHTML('beforeend',est.map((e,i)=>`<button class="st" id="st${i}" aria-pressed="${i===0}"><i>${i+1}</i><b>${e.t}</b><small>${e.s}</small></button>`).join(''));
+const ver=i=>{const e=est[i];D.innerHTML=`<p class="nota" style="color:inherit;opacity:.8;margin:0">Estación ${i+1} de 8 · ${e.q}</p><h3>${e.t}</h3><p class="que">${e.d}</p><code>${e.c}</code>${i===7?'<p class="loop">↺ Lo aprendido regresa a las estaciones 3 y 6.</p>':''}`;
+ document.querySelectorAll('.st').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));};
+L.addEventListener('click',ev=>{const b=ev.target.closest('.st');if(b)ver(+b.id.slice(2));});
+ver(0);
+
+const fm=[
+ {t:"Vertical",r:"Reels, TikTok, anuncios",d:"La toma llena la pantalla; caben todos los efectos.",svg:'<rect x="70" y="5" width="80" height="140" rx="10" fill="#00a86b"/><circle cx="110" cy="55" r="18" fill="#ffd6e0"/><rect x="86" y="78" width="48" height="40" rx="8" fill="#ffd6e0"/><rect x="80" y="120" width="60" height="8" rx="4" fill="#fff"/>'},
+ {t:"Mitad",r:"Explicar con apoyos",d:"Cuando aparece un gráfico, tú bajas y el gráfico ocupa la parte de arriba.",svg:'<rect x="70" y="5" width="80" height="140" rx="10" fill="#0b0f0d"/><rect x="76" y="12" width="68" height="58" rx="6" fill="#00a86b"/><rect x="82" y="20" width="40" height="6" rx="3" fill="#fff"/><rect x="82" y="32" width="54" height="6" rx="3" fill="#fff"/><rect x="82" y="44" width="30" height="6" rx="3" fill="#fff"/><circle cx="110" cy="98" r="16" fill="#ffd6e0"/><rect x="88" y="116" width="44" height="24" rx="8" fill="#ffd6e0"/>'},
+ {t:"Pantalla y cara",r:"Tutoriales y demos",d:"De una grabación de pantalla con cámara: la pantalla arriba y tu cara grande abajo.",svg:'<rect x="70" y="5" width="80" height="140" rx="10" fill="#0b0f0d"/><rect x="76" y="12" width="68" height="70" rx="4" fill="#e6f7ef"/><rect x="82" y="20" width="44" height="7" rx="3" fill="#00a86b"/><rect x="82" y="32" width="56" height="5" rx="2" fill="#4b5a52"/><rect x="82" y="56" width="26" height="10" rx="5" fill="#00a86b"/><rect x="70" y="84" width="80" height="3" fill="#00a86b"/><circle cx="110" cy="110" r="16" fill="#ffd6e0"/>'},
+ {t:"Horizontal",r:"YouTube y VSL",d:"16:9; los gráficos entran en un panel lateral y la toma se corre.",svg:'<rect x="10" y="30" width="200" height="112" rx="10" fill="#0b0f0d"/><circle cx="62" cy="76" r="18" fill="#ffd6e0"/><rect x="40" y="98" width="44" height="34" rx="8" fill="#ffd6e0"/><rect x="118" y="38" width="86" height="96" rx="6" fill="#00a86b"/><rect x="126" y="50" width="56" height="6" rx="3" fill="#fff"/><rect x="126" y="64" width="66" height="6" rx="3" fill="#fff"/><rect x="126" y="78" width="40" height="6" rx="3" fill="#fff"/>'}];
+document.getElementById('formatos').innerHTML=fm.map(f=>`<div class="fmt"><svg viewBox="0 0 220 150" role="img" aria-label="Formato ${f.t}">${f.svg}</svg><h3>${f.t}</h3><p class="nota" style="margin:0 0 4px">${f.r}</p><p style="margin:0;font-size:15px">${f.d}</p></div>`).join('');
+
+const nv=[["0","Limpio","Mejores tomas, cortes, subtítulos con tu marca y volumen de redes. Automático."],["1","Base","Más rótulos automáticos: el gancho como título, números en grande, preguntas y CTA. Automático."],["2","Receta","Efectos del arsenal elegidos según el momento y la marca (chat con IA, flujo, comprobantes…). Lo decido yo; tú revisas."],["3","Firma","Efectos con tu silueta: texto detrás de ti, rayos X, foco de confesión, tarjeta en tu mano, mitad motion."],["4","A medida","Un efecto nuevo hecho para esa pieza. Si funciona, entra al arsenal para siempre."]];
+document.getElementById('niveles').innerHTML=nv.map(n=>`<div class="niv"><b class="n">${n[0]}</b><b>${n[1]}</b><span>${n[2]}</span></div>`).join('');
+
+const ar=[["Persona e interfaz",63],["Pantalla y demo",27],["Prueba y dinero",24],["Firma (tu silueta)",17],["Sonidos",64]];const mx=64;
+document.getElementById('barras').innerHTML=ar.map(a=>`<div class="barra"><span>${a[0]}</span><div class="t"><span style="width:${a[1]/mx*100}%"></span></div><b class="v">${a[1]}</b></div>`).join('');
+
+const ci=[["Registrar","al entregar: qué efectos, formato y gancho se usaron"],["Opinar","tu 👍 o 👎 sobre la pieza o un efecto"],["Medir","vistas, retención a 3 s, clics, leads"],["Calificar","ranking por proyecto y uno global"],["Mejorar","lo que funciona sube en recetas y guía"]];
+document.getElementById('ciclo').innerHTML=ci.map((c,i)=>`<div class="paso"><b>${i+1}. ${c[0]}</b><small>${c[1]}</small></div>`).join('');
+
+const tb=[["Ver todos los efectos en video","inspiracion/*_catalogo_9x16_v2.mp4 y FIRMA_catalogo","Estudio"],["Saber qué efecto usar","ARSENAL/INDICE_RAPIDO.md y CATALOGO.md","Estudio"],["Recetas por tipo de video","ARSENAL/RECETAS.md y estructuras\\ del proyecto","Estudio + proyecto"],["Entender la arquitectura","FABRICA/LEEME.md","Estudio"],["Cambiar colores, letra o subtítulos","marca/estilo.json del proyecto","Proyecto"],["Lo aprobado y lo descartado","marca/GUIA_DE_ESTILO.md","Proyecto"],["Qué efecto cuenta cada idea del negocio","ARSENAL_EMPRESARIOS.md","Proyecto"],["Qué ha funcionado","aprendizaje/RANKING.md","Proyecto"],["Un video en proceso","10_TRABAJO\\<pieza>/pieza.json","Pieza"],["Los finales","20_ENTREGA/","Proyecto"]];
+document.getElementById('tabla').innerHTML=tb.map(r=>`<tr><td data-l="Quieres…">${r[0]}</td><td data-l="Lo encuentras en"><code>${r[1]}</code></td><td data-l="Es de">${r[2]}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

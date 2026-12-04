@@ -1,0 +1,68 @@
+{
+ "nombre": "anuncio_historia",
+ "para": "anuncio 45–75 s: dolor → giro → solución → prueba → CTA",
+ "formato": "vertical (y 4:5 cuando exista)",
+ "densidad": "10–16 efectos por minuto",
+ "beats": [
+  {
+   "momento": "gancho",
+   "efectos": [
+    "TextoDetras:revista",
+    "AppMensajes"
+   ],
+   "sonido": "pulso_tension"
+  },
+  {
+   "momento": "dolor",
+   "efectos": [
+    "Calculadora:fuga",
+    "Pensamientos:burbujas",
+    "CongeladoJugada"
+   ],
+   "sonido": "tic_tac + pulso_tension"
+  },
+  {
+   "momento": "giro",
+   "efectos": [
+    "CambioEscena",
+    "ContornoNeon:eco",
+    "PersonaASCII"
+   ],
+   "sonido": "destello / glitch_corto"
+  },
+  {
+   "momento": "solucion",
+   "efectos": [
+    "Flujo:linea",
+    "AppChat (cotizacion)",
+    "TarjetaEnMano:cotizacion"
+   ],
+   "sonido": "subida_ui + mensaje"
+  },
+  {
+   "momento": "prueba",
+   "efectos": [
+    "Testimonio:chat",
+    "Comparar:columnas"
+   ],
+   "sonido": "marcador / contador"
+  },
+  {
+   "momento": "oferta",
+   "efectos": [
+    "Checklist",
+    "Sello:insignia"
+   ],
+   "sonido": "exito"
+  },
+  {
+   "momento": "cta",
+   "efectos": [
+    "Navegador",
+    "AppFormulario",
+    "Garabato:flecha"
+   ],
+   "sonido": "clic_mouse + exito"
+  }
+ ]
+}

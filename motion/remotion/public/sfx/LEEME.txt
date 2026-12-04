@@ -1,0 +1,1 @@
+Sonidos 100 % sintetizados en este estudio (herramientas\sfx_arsenal.py). Libres para cualquier uso. Ver manifest.json.

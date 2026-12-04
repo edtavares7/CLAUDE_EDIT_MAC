@@ -1,0 +1,25 @@
+{
+  "_nota": "Ajustes por defecto de la fábrica de clips para TODOS los proyectos. Cada proyecto los cambia en su marca/estilo.json → \"fabrica\" (solo lo que quiera distinto).",
+  "cortos": {
+    "cantidad": 6,
+    "min": 20,
+    "max": 60
+  },
+  "medios": {
+    "cantidad": 2,
+    "min": 90,
+    "max": 240
+  },
+  "analizar_cara": true,
+  "layout_vertical": "vertical",
+  "layout_horizontal": "pantalla_y_cara",
+  "layout_medio_horizontal": "horizontal",
+  "receta_corto": "reel_educativo",
+  "receta_medio": "medio_educativo",
+  "firma_en_gancho": false,
+  "cta_texto": "",
+  "ganchos_extra": [],
+  "musica": null,
+  "formatos_extra": [],
+  "_nota_formatos": "formatos_extra: otros formatos del mismo clip, p. ej. [\"4x5\"] para feed o [\"4x5\",\"1x1\"]"
+}
